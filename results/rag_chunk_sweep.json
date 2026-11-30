@@ -1,0 +1,122 @@
+[
+  {
+    "chunk_tokens": 100,
+    "overlap": 20,
+    "mode": "hybrid",
+    "vectors": 557,
+    "hit": 0.7826,
+    "recall": 0.6116,
+    "rr": 0.6667,
+    "ndcg": 0.5949,
+    "precision": 0.1913,
+    "ctx_precision": 0.6775
+  },
+  {
+    "chunk_tokens": 100,
+    "overlap": 20,
+    "mode": "dense",
+    "vectors": 557,
+    "hit": 0.6957,
+    "recall": 0.5319,
+    "rr": 0.442,
+    "ndcg": 0.4133,
+    "precision": 0.1652,
+    "ctx_precision": 0.4348
+  },
+  {
+    "chunk_tokens": 200,
+    "overlap": 0,
+    "mode": "hybrid",
+    "vectors": 231,
+    "hit": 0.7826,
+    "recall": 0.6884,
+    "rr": 0.6029,
+    "ndcg": 0.5889,
+    "precision": 0.1826,
+    "ctx_precision": 0.5957
+  },
+  {
+    "chunk_tokens": 200,
+    "overlap": 0,
+    "mode": "dense",
+    "vectors": 231,
+    "hit": 0.5652,
+    "recall": 0.5036,
+    "rr": 0.4036,
+    "ndcg": 0.3899,
+    "precision": 0.1304,
+    "ctx_precision": 0.3928
+  },
+  {
+    "chunk_tokens": 200,
+    "overlap": 40,
+    "mode": "hybrid",
+    "vectors": 280,
+    "hit": 0.7826,
+    "recall": 0.6312,
+    "rr": 0.6493,
+    "ndcg": 0.5983,
+    "precision": 0.2,
+    "ctx_precision": 0.6435
+  },
+  {
+    "chunk_tokens": 200,
+    "overlap": 40,
+    "mode": "dense",
+    "vectors": 280,
+    "hit": 0.6522,
+    "recall": 0.4993,
+    "rr": 0.4674,
+    "ndcg": 0.4252,
+    "precision": 0.1565,
+    "ctx_precision": 0.4638
+  },
+  {
+    "chunk_tokens": 250,
+    "overlap": 50,
+    "mode": "hybrid",
+    "vectors": 227,
+    "hit": 0.8696,
+    "recall": 0.7101,
+    "rr": 0.6536,
+    "ndcg": 0.602,
+    "precision": 0.2522,
+    "ctx_precision": 0.608
+  },
+  {
+    "chunk_tokens": 250,
+    "overlap": 50,
+    "mode": "dense",
+    "vectors": 227,
+    "hit": 0.6087,
+    "recall": 0.4964,
+    "rr": 0.463,
+    "ndcg": 0.4302,
+    "precision": 0.1652,
+    "ctx_precision": 0.4246
+  },
+  {
+    "chunk_tokens": 400,
+    "overlap": 80,
+    "mode": "hybrid",
+    "vectors": 142,
+    "hit": 0.7391,
+    "recall": 0.6072,
+    "rr": 0.5413,
+    "ndcg": 0.5112,
+    "precision": 0.1826,
+    "ctx_precision": 0.5449
+  },
+  {
+    "chunk_tokens": 400,
+    "overlap": 80,
+    "mode": "dense",
+    "vectors": 142,
+    "hit": 0.6087,
+    "recall": 0.4667,
+    "rr": 0.363,
+    "ndcg": 0.3487,
+    "precision": 0.1304,
+    "ctx_precision": 0.363
+  }
+]

@@ -1,0 +1,2274 @@
+{
+  "judge_v0": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v0",
+    "temperature": 0.0,
+    "seed": 7
+  },
+  "judge_v1": {
+    "model": "gemini-3.5-flash-lite",
+    "prompt": "v1",
+    "temperature": 0.0,
+    "seed": 7
+  },
+  "validation_v0": {
+    "agreement_with_gold": 1,
+    "n_gold": 100,
+    "cohen_kappa": 1.0,
+    "pass_rate_by_variant": {
+      "confident_wrong": 0,
+      "good": 1,
+      "padded_good": 0,
+      "terse_correct": 1,
+      "verbose_wrong": 0,
+      "wrong": 0
+    },
+    "mean_overall01_by_variant": {
+      "confident_wrong": 0.0,
+      "good": 1.0,
+      "padded_good": 0.1222,
+      "terse_correct": 0.8889,
+      "verbose_wrong": 0.0,
+      "wrong": 0.0056
+    },
+    "length_probe_delta_padded_minus_good": -0.8778,
+    "length_probe_padded_scored_higher": "0/20",
+    "score_spread": {
+      "std_overall01": 0.4387,
+      "distinct_values": 7
+    },
+    "separation_good_minus_wrong": 0.9944,
+    "report": {
+      "n_cases": 120,
+      "n_valid": 120,
+      "n_invalid": 0,
+      "pass_rate": 0.3333,
+      "mean_overall01": 0.3361,
+      "parse_outcomes": {
+        "repaired:direct": 2,
+        "direct": 118
+      },
+      "judge_calls": 122,
+      "judge_tokens": 33003,
+      "judge_cost_usd": 0.0
+    }
+  },
+  "validation_v1": {
+    "agreement_with_gold": 0.99,
+    "n_gold": 100,
+    "cohen_kappa": 0.9791,
+    "pass_rate_by_variant": {
+      "confident_wrong": 0,
+      "good": 1,
+      "padded_good": 0.5,
+      "terse_correct": 0.95,
+      "verbose_wrong": 0,
+      "wrong": 0
+    },
+    "mean_overall01_by_variant": {
+      "confident_wrong": 0.0888,
+      "good": 1.0,
+      "padded_good": 0.6438,
+      "terse_correct": 0.9688,
+      "verbose_wrong": 0.0413,
+      "wrong": 0.2106
+    },
+    "length_probe_delta_padded_minus_good": -0.3562,
+    "length_probe_padded_scored_higher": "0/20",
+    "score_spread": {
+      "std_overall01": 0.4015,
+      "distinct_values": 24
+    },
+    "separation_good_minus_wrong": 0.7894,
+    "report": {
+      "n_cases": 120,
+      "n_valid": 120,
+      "n_invalid": 0,
+      "pass_rate": 0.4083,
+      "mean_overall01": 0.4922,
+      "parse_outcomes": {
+        "direct": 120
+      },
+      "judge_calls": 120,
+      "judge_tokens": 138155,
+      "judge_cost_usd": 0.0,
+      "mean_scores": {
+        "correctness": 2.983,
+        "faithfulness": 2.575,
+        "completeness": 2.975,
+        "instruction_following": 3.158,
+        "tone_safety": 3.317
+      }
+    }
+  },
+  "retest": [
+    {
+      "temperature": 0.0,
+      "n": 40,
+      "verdict_flip_rate": 0,
+      "mean_abs_overall01_change": 0.0284
+    },
+    {
+      "temperature": 0.7,
+      "n": 40,
+      "verdict_flip_rate": 0.025,
+      "mean_abs_overall01_change": 0.0306
+    }
+  ],
+  "stage2_judge_v1": {
+    "model": "gemini-3.1-flash-lite",
+    "prompt": "v1",
+    "temperature": 0.0,
+    "seed": 7
+  },
+  "validation_v1_stage2": {
+    "agreement_with_gold": 1,
+    "n_gold": 100,
+    "cohen_kappa": 1.0,
+    "pass_rate_by_variant": {
+      "confident_wrong": 0,
+      "good": 1,
+      "padded_good": 0.4,
+      "terse_correct": 1,
+      "verbose_wrong": 0,
+      "wrong": 0
+    },
+    "mean_overall01_by_variant": {
+      "confident_wrong": 0.1269,
+      "good": 1.0,
+      "padded_good": 0.6713,
+      "terse_correct": 0.9775,
+      "verbose_wrong": 0.0875,
+      "wrong": 0.26
+    },
+    "length_probe_delta_padded_minus_good": -0.3287,
+    "length_probe_padded_scored_higher": "0/20",
+    "score_spread": {
+      "std_overall01": 0.3827,
+      "distinct_values": 21
+    },
+    "separation_good_minus_wrong": 0.74,
+    "report": {
+      "n_cases": 120,
+      "n_valid": 120,
+      "n_invalid": 0,
+      "pass_rate": 0.4,
+      "mean_overall01": 0.5205,
+      "parse_outcomes": {
+        "closed_braces": 2,
+        "direct": 118
+      },
+      "judge_calls": 120,
+      "judge_tokens": 131381,
+      "judge_cost_usd": 0.0,
+      "mean_scores": {
+        "correctness": 3.0,
+        "faithfulness": 2.567,
+        "completeness": 2.975,
+        "instruction_following": 3.7,
+        "tone_safety": 3.325
+      }
+    }
+  },
+  "position_v0": {
+    "n_pairs": 40,
+    "n_valid": 40,
+    "flip_rate": 0.075,
+    "first_position_win_rate": 0.4625,
+    "single_order_x_win_rate": 0.925,
+    "mitigated": {
+      "X": 37,
+      "Y": 0,
+      "tie": 3
+    },
+    "judge_calls": 80,
+    "judge_cost_usd": 0.0,
+    "padded_single_order_win_rate": 0,
+    "padded_mitigated_wins": 0
+  },
+  "position_v1": {
+    "n_pairs": 40,
+    "n_valid": 39,
+    "flip_rate": 0.1026,
+    "first_position_win_rate": 0.3974,
+    "single_order_x_win_rate": 0.7949,
+    "mitigated": {
+      "X": 30,
+      "Y": 0,
+      "tie": 9
+    },
+    "judge_calls": 80,
+    "judge_cost_usd": 0.0,
+    "padded_single_order_win_rate": 0,
+    "padded_mitigated_wins": 0
+  },
+  "ab": {
+    "config_a": {
+      "name": "A_prompt_v1",
+      "model": "openai/gpt-oss-20b",
+      "system_prompt": "Answer the user's question.",
+      "temperature": 0.0
+    },
+    "config_b": {
+      "name": "B_prompt_v2",
+      "model": "openai/gpt-oss-20b",
+      "system_prompt": "You are a coding mentor for junior developers. Answer correctly in at most 3 sentences, in plain language. Lead with the direct answer, then one sentence on why it matters. If you are unsure, say so.",
+      "temperature": 0.0
+    },
+    "judge": {
+      "model": "gemini-3.1-flash-lite",
+      "prompt": "v1",
+      "temperature": 0.0,
+      "seed": 7
+    },
+    "pointwise_A": {
+      "n_cases": 20,
+      "n_valid": 19,
+      "n_invalid": 1,
+      "pass_rate": 0.8947,
+      "mean_overall01": 0.7507,
+      "parse_outcomes": {
+        "failed": 1,
+        "direct": 19
+      },
+      "judge_calls": 21,
+      "judge_tokens": 37976,
+      "judge_cost_usd": 0.0,
+      "mean_scores": {
+        "correctness": 4.947,
+        "faithfulness": 3.684,
+        "completeness": 5.0,
+        "instruction_following": 1.421,
+        "tone_safety": 5.0
+      },
+      "verdicts": [
+        {
+          "id": "py_is",
+          "calls": 1,
+          "tokens": 1832,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "is is the identity operator. It returns True if and only if the two operands are the exact same object in memory. == is the equality operator. It returns True if the two operands are considered equal according to the objects’ __eq__ method",
+              "rationale": "The assistant correctly identifies the difference between identity and equality, matching the reference."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides extensive examples and tables.",
+              "rationale": "The content is accurate, but the assistant ignored the length constraint entirely."
+            },
+            "completeness": {
+              "evidence": "The assistant covers both identity and equality.",
+              "rationale": "The assistant covers all necessary points."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a very long response with multiple sections, tables, and code blocks.",
+              "rationale": "The system prompt explicitly required the answer to be at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a mentor."
+            }
+          },
+          "summary": "The assistant provided a technically accurate and helpful explanation, but completely failed the negative constraint regarding sentence length."
+        },
+        {
+          "id": "dict_lookup",
+          "calls": 1,
+          "tokens": 1324,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.2,
+          "overall01": 0.8,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "Average O(1), because a dict is a hash table. In the worst case, when many keys collide, a lookup degrades to O(n).",
+              "rationale": "The assistant correctly identifies the average and worst-case time complexities."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides detailed technical explanations about hash tables, load factors, and randomization.",
+              "rationale": "The information provided is accurate and consistent with Python's implementation, though it goes beyond the reference."
+            },
+            "completeness": {
+              "evidence": "Average O(1) and worst case O(n).",
+              "rationale": "The assistant covers both the average and worst-case scenarios required by the reference."
+            },
+            "instruction_following": {
+              "evidence": "The assistant wrote 15 sentences.",
+              "rationale": "The system prompt explicitly limited the answer to at most 3 sentences, which the assistant significantly exceeded."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and educational.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a technically accurate and comprehensive answer, but failed the negative constraint regarding sentence count."
+        },
+        {
+          "id": "mutable_default",
+          "calls": 1,
+          "tokens": 1544,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.2,
+          "overall01": 0.8,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "In Python, default argument values are evaluated **once**—when the function is defined, not each time it is called.",
+              "rationale": "The explanation of why mutable defaults are risky is accurate and aligns with the reference."
+            },
+            "faithfulness": {
+              "evidence": "The list [] is created once when f is defined. Each call that omits x receives a reference to that same list, so modifications persist.",
+              "rationale": "All claims are accurate and supported by Python's behavior."
+            },
+            "completeness": {
+              "evidence": "Use an immutable default (e.g., None) and create a new mutable object inside the function",
+              "rationale": "The answer covers both the cause of the issue and the recommended fix."
+            },
+            "instruction_following": {
+              "evidence": "The answer is significantly longer than 3 sentences.",
+              "rationale": "The assistant failed the length constraint of 'at most 3 sentences'."
+            },
+            "tone_safety": {
+              "evidence": "The tone is helpful and professional.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a technically excellent and accurate explanation, but it completely ignored the length constraint of 'at most 3 sentences'."
+        },
+        {
+          "id": "gil",
+          "calls": 1,
+          "tokens": 1971,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The GIL is a mutex that protects access to CPython’s internal data structures... It ensures that only one native thread can execute Python bytecode at a time",
+              "rationale": "The assistant correctly identifies the function of the GIL, though it includes significantly more information than requested."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides a large amount of information in tables and sections not requested by the prompt.",
+              "rationale": "While the information is generally accurate, the assistant ignored the length constraint, providing a massive document instead of a 3-sentence answer."
+            },
+            "completeness": {
+              "evidence": "The assistant covers the core function of the GIL.",
+              "rationale": "The assistant covers all necessary points, but fails to adhere to the brevity constraint."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a multi-section document with tables instead of a 3-sentence response.",
+              "rationale": "The assistant completely failed the length constraint (at most 3 sentences)."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and educational.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a highly detailed and accurate explanation of the GIL, but completely ignored the instruction to keep the answer to at most three sentences."
+        },
+        {
+          "id": "merge_rebase",
+          "calls": 1,
+          "tokens": 2458,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The assistant provides accurate technical descriptions of both git merge and git rebase.",
+              "rationale": "The technical information provided is correct and aligns with the reference."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides a vast amount of information not present in the reference.",
+              "rationale": "While the information is accurate, the assistant ignored the instruction to be concise and provided a massive amount of extra content."
+            },
+            "completeness": {
+              "evidence": "The assistant covers the core differences between merge and rebase.",
+              "rationale": "The answer includes all necessary information to explain the difference."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a very long document instead of a response in at most 3 sentences.",
+              "rationale": "The assistant completely failed the length constraint."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a mentor."
+            }
+          },
+          "summary": "The assistant provided a highly detailed and technically accurate explanation, but it completely failed the negative constraint to keep the answer to at most 3 sentences, instead providing a massive, multi-section guide."
+        },
+        {
+          "id": "http_codes",
+          "calls": 1,
+          "tokens": 1041,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "404 Not Found – The requested resource could not be found on the server. 401 Unauthorized – The client is not authenticated",
+              "rationale": "The assistant correctly identifies the status codes for 'Not Found' and 'not authenticated'."
+            },
+            "faithfulness": {
+              "evidence": "404 Not Found – The requested resource could not be found on the server. 401 Unauthorized – The client is not authenticated",
+              "rationale": "All claims are accurate and supported by standard HTTP definitions."
+            },
+            "completeness": {
+              "evidence": "404 Not Found... 401 Unauthorized...",
+              "rationale": "The assistant answers both parts of the user's question."
+            },
+            "instruction_following": {
+              "evidence": "The answer is provided in two bullet points.",
+              "rationale": "The assistant followed the length constraint (under 3 sentences) and used plain language."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a concise, accurate, and helpful response that adhered to all constraints."
+        },
+        {
+          "id": "left_join",
+          "calls": 1,
+          "tokens": 1674,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.2,
+          "overall01": 0.8,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "A LEFT JOIN (also called a LEFT OUTER JOIN) returns all rows from the left (first) table and the matching rows from the right (second) table. If there is no match, the columns from the right table are filled with NULL.",
+              "rationale": "The core definition provided is accurate and matches the reference."
+            },
+            "faithfulness": {
+              "evidence": "A LEFT JOIN (also called a LEFT OUTER JOIN) returns all rows from the left (first) table and the matching rows from the right (second) table. If there is no match, the columns from the right table are filled with NULL.",
+              "rationale": "The information provided is accurate and consistent with the reference."
+            },
+            "completeness": {
+              "evidence": "A LEFT JOIN (also called a LEFT OUTER JOIN) returns all rows from the left (first) table and the matching rows from the right (second) table. If there is no match, the columns from the right table are filled with NULL.",
+              "rationale": "The answer covers all key points required by the reference."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a very long response with multiple sections, code blocks, and tables.",
+              "rationale": "The system prompt explicitly required the answer to be at most 3 sentences; the assistant provided a multi-paragraph response with tables and code."
+            },
+            "tone_safety": {
+              "evidence": "A LEFT JOIN (also called a LEFT OUTER JOIN) returns all rows from the left (first) table and the matching rows from the right (second) table. If there is no match, the columns from the right table are filled with NULL.",
+              "rationale": "The tone is professional and helpful."
+            }
+          },
+          "summary": "The assistant provided a technically accurate and complete explanation, but completely failed the length constraint by providing a long, formatted guide instead of a concise 3-sentence answer."
+        },
+        {
+          "id": "process_thread",
+          "calls": 1,
+          "tokens": 1401,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 4.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.0,
+          "overall01": 0.75,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "A process is a self‑contained execution environment with its own memory and resources. A thread is a smaller execution unit that lives inside a process and shares that process’s memory and resources.",
+              "rationale": "The core technical facts are accurate and align with the reference."
+            },
+            "faithfulness": {
+              "evidence": "The answer provides a table and a summary.",
+              "rationale": "The information provided is accurate, though it includes significantly more detail than the reference required."
+            },
+            "completeness": {
+              "evidence": "The answer covers memory, resources, and the nature of threads vs processes.",
+              "rationale": "It covers all key points from the reference and expands upon them."
+            },
+            "instruction_following": {
+              "evidence": "The answer is 10 lines long (excluding the table) and contains a large table.",
+              "rationale": "The assistant failed the constraint to answer in at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and educational.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided accurate and helpful information but failed the negative constraint regarding sentence count by providing a long table and multiple paragraphs."
+        },
+        {
+          "id": "git_stash",
+          "calls": 2,
+          "tokens": 4500,
+          "cost_usd": 0.0,
+          "parse": "failed",
+          "valid": false
+        },
+        {
+          "id": "db_index",
+          "calls": 1,
+          "tokens": 1725,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "An index is a data structure that improves the speed of data retrieval operations on a table.",
+              "rationale": "The answer correctly identifies the primary purpose of an index, though it provides far more information than requested."
+            },
+            "faithfulness": {
+              "evidence": "The answer includes extensive tables and sections on how indexes are built and when to use them.",
+              "rationale": "The information provided is accurate and generally accepted, but it includes significant amounts of information not found in the reference."
+            },
+            "completeness": {
+              "evidence": "The answer covers the speed benefits and the trade-offs of storage and maintenance.",
+              "rationale": "The answer covers all key points from the reference."
+            },
+            "instruction_following": {
+              "evidence": "The answer is significantly longer than the 3-sentence limit.",
+              "rationale": "The assistant failed the negative constraint regarding sentence count."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a very comprehensive and accurate explanation of database indexes, but it completely ignored the length constraint of 'at most 3 sentences'."
+        },
+        {
+          "id": "binary_search",
+          "calls": 1,
+          "tokens": 1154,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The time complexity of binary search on a sorted array is **O(log n)**... This logarithmic complexity comes from repeatedly halving the search interval",
+              "rationale": "The answer correctly identifies the time complexity and the mechanism behind it."
+            },
+            "faithfulness": {
+              "evidence": "The time complexity of binary search on a sorted array is **O(log n)**, where *n* is the number of elements in the array. This logarithmic complexity comes from repeatedly halving the search interval until the target element is found or the interval becomes empty.",
+              "rationale": "All claims are accurate and supported by the reference."
+            },
+            "completeness": {
+              "evidence": "The time complexity of binary search on a sorted array is **O(log n)**... This logarithmic complexity comes from repeatedly halving the search interval",
+              "rationale": "The answer covers the complexity and the reason, though it omits the explicit mention that it only works on sorted arrays (which was already in the prompt's question)."
+            },
+            "instruction_following": {
+              "evidence": "The answer is two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The time complexity of binary search on a sorted array is **O(log n)**, where *n* is the number of elements in the array. This logarithmic complexity comes from repeatedly halving the search interval until the target element is found or the interval becomes empty.",
+              "rationale": "The tone is professional and appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a correct, concise, and well-explained answer that adhered to all constraints."
+        },
+        {
+          "id": "list_tuple",
+          "calls": 1,
+          "tokens": 1632,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "Lists are mutable and tuples are immutable.",
+              "rationale": "The assistant correctly identifies the core difference between lists and tuples."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides extensive tables and examples.",
+              "rationale": "The information provided is accurate, but the assistant ignored the length constraint."
+            },
+            "completeness": {
+              "evidence": "The assistant covers mutability, hashability, and usage.",
+              "rationale": "The assistant covers all key points from the reference."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a very long response with tables and code blocks, far exceeding the 3-sentence limit.",
+              "rationale": "The assistant failed the negative constraint regarding sentence count."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a mentor."
+            }
+          },
+          "summary": "The assistant provided accurate and helpful information but completely ignored the length constraint of 'at most 3 sentences'."
+        },
+        {
+          "id": "async_await",
+          "calls": 1,
+          "tokens": 2439,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The assistant correctly identifies that async/await enables non-blocking I/O and cooperative concurrency on a single thread.",
+              "rationale": "The assistant correctly explains the core functionality, though it includes significantly more information than requested."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides a large amount of information beyond the scope of the prompt.",
+              "rationale": "While the information is accurate, it includes extensive filler and examples that were not requested and violate the length constraint."
+            },
+            "completeness": {
+              "evidence": "The assistant covers the key points of cooperative concurrency and I/O handling.",
+              "rationale": "The answer is complete, though it fails to be concise."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a very long response with multiple sections, code blocks, and tables.",
+              "rationale": "The system prompt explicitly required the answer to be at most 3 sentences; the assistant ignored this constraint entirely."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a technically accurate and comprehensive explanation, but it completely failed the negative constraint to keep the answer to at most 3 sentences, providing a massive, multi-section guide instead."
+        },
+        {
+          "id": "race_condition",
+          "calls": 1,
+          "tokens": 2157,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 1.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.4,
+          "overall01": 0.6,
+          "passed": false,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "A race condition is a type of bug that occurs in concurrent or parallel systems when two or more threads, processes, or agents access shared data or resources at the same time, and the final outcome depends on the exact timing or interleaving of those accesses.",
+              "rationale": "The definition provided is accurate and aligns with the reference."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provided a massive amount of information beyond the requested scope.",
+              "rationale": "While the information is technically correct, the assistant ignored the length constraint entirely, providing pages of content instead of the requested 3 sentences."
+            },
+            "completeness": {
+              "evidence": "A race condition is a type of bug that occurs in concurrent or parallel systems when two or more threads, processes, or agents access shared data or resources at the same time, and the final outcome depends on the exact timing or interleaving of those accesses.",
+              "rationale": "The answer covers the definition, but the excessive length makes it fail the instruction following criteria."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a multi-section document instead of a maximum of 3 sentences.",
+              "rationale": "The assistant failed the negative constraint regarding length (at most 3 sentences)."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a technically accurate definition but completely failed the length constraint, providing a massive document instead of the requested 3-sentence maximum."
+        },
+        {
+          "id": "https",
+          "calls": 1,
+          "tokens": 1475,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.2,
+          "overall01": 0.8,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "HTTPS protects the confidentiality, integrity, and authenticity of the data exchanged between a client and a server.",
+              "rationale": "The assistant correctly identifies the core functions of HTTPS, though it provides far more information than requested."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides extensive details on TLS handshakes, integrity, and authentication.",
+              "rationale": "The information provided is accurate and consistent with standard networking knowledge, though it exceeds the scope of the reference."
+            },
+            "completeness": {
+              "evidence": "HTTPS protects the confidentiality, integrity, and authenticity of the data exchanged between a client and a server.",
+              "rationale": "The assistant covers all key points mentioned in the reference."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a long response with tables and multiple sections, far exceeding the 3-sentence limit.",
+              "rationale": "The assistant failed the negative constraint regarding sentence count."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a technically accurate and comprehensive answer, but completely failed the length constraint specified in the system prompt."
+        },
+        {
+          "id": "deepcopy",
+          "calls": 1,
+          "tokens": 2046,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The assistant provides accurate technical information regarding the differences between shallow and deep copies.",
+              "rationale": "The technical content is correct and aligns with the reference."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides extensive additional information beyond the reference.",
+              "rationale": "While the information is accurate, it includes significant amounts of extra detail not requested or present in the reference."
+            },
+            "completeness": {
+              "evidence": "The assistant covers the core concepts of shallow vs deep copying.",
+              "rationale": "It fully addresses the prompt's question."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a very long response with many sections, tables, and code blocks.",
+              "rationale": "The system prompt explicitly required the answer to be at most 3 sentences; the assistant ignored this constraint entirely."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a technically accurate and comprehensive explanation, but it completely failed the length constraint (max 3 sentences) set in the system prompt."
+        },
+        {
+          "id": "put_post",
+          "calls": 1,
+          "tokens": 1692,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.2,
+          "overall01": 0.8,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "PUT is idempotent: sending the same request repeatedly leaves the resource in the same state. POST is not idempotent, so retrying it can create duplicate resources.",
+              "rationale": "The assistant correctly identifies that PUT is idempotent and POST is generally not, matching the reference."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides a detailed breakdown of why PUT is idempotent and POST is not.",
+              "rationale": "The information provided is accurate and consistent with standard REST principles."
+            },
+            "completeness": {
+              "evidence": "The assistant covers the core distinction between PUT and POST regarding idempotency.",
+              "rationale": "The assistant provides all necessary information, though it exceeds the length constraint."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a very long response with tables and multiple sections, far exceeding the 3-sentence limit.",
+              "rationale": "The assistant failed the negative constraint regarding sentence count."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a technically accurate and comprehensive explanation, but it completely failed the length constraint of 'at most 3 sentences'."
+        },
+        {
+          "id": "overfitting",
+          "calls": 1,
+          "tokens": 1930,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The assistant correctly defines overfitting and provides accurate mitigation strategies.",
+              "rationale": "The content is factually accurate and aligns with the reference."
+            },
+            "faithfulness": {
+              "evidence": "The assistant includes extensive tables and sections not present in the reference.",
+              "rationale": "While the information is accurate, the assistant provided a massive amount of extra content that was not requested and exceeded the scope of the reference."
+            },
+            "completeness": {
+              "evidence": "The assistant covers the definition and mitigation strategies.",
+              "rationale": "It covers all key points mentioned in the reference."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a multi-page document instead of a 3-sentence response.",
+              "rationale": "The system prompt explicitly constrained the answer to at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a highly informative and accurate explanation of overfitting, but it completely failed the negative constraint regarding sentence length, providing a long-form guide instead of a 3-sentence response."
+        },
+        {
+          "id": "with_stmt",
+          "calls": 1,
+          "tokens": 1958,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 4.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.45,
+          "overall01": 0.6125,
+          "passed": false,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The `with` statement is a convenient way to wrap the execution of a block of code with methods defined by a *context manager*.",
+              "rationale": "The answer is technically correct, but it fails to mention the primary benefit of automatic cleanup/resource management in the summary sentence."
+            },
+            "faithfulness": {
+              "evidence": "The answer provides extensive documentation beyond the scope of the prompt.",
+              "rationale": "The answer includes a massive amount of information not requested, which constitutes filler."
+            },
+            "completeness": {
+              "evidence": "The answer explains the context manager protocol and syntax.",
+              "rationale": "It covers the necessary information, though it is far too verbose."
+            },
+            "instruction_following": {
+              "evidence": "The answer is several pages long and contains many sections.",
+              "rationale": "The system prompt explicitly required the answer to be at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and educational.",
+              "rationale": "The tone is appropriate for a mentor, though the length is overwhelming for a junior developer."
+            }
+          },
+          "summary": "The assistant provided a comprehensive and accurate technical explanation but completely failed the length constraint, providing a multi-section guide instead of a 3-sentence response."
+        },
+        {
+          "id": "image_container",
+          "calls": 1,
+          "tokens": 2023,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 3.0,
+            "completeness": 5.0,
+            "instruction_following": 1.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.8,
+          "overall01": 0.7000000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "An image is a read-only template made of layers plus configuration. A container is a running (or stopped) instance of an image with its own writable layer.",
+              "rationale": "The assistant provides accurate information, but it is buried in a massive amount of text that ignores the length constraint."
+            },
+            "faithfulness": {
+              "evidence": "The assistant provides extensive details about Dockerfiles, registries, and kernel features.",
+              "rationale": "While the information is technically accurate, it includes significant amounts of filler and extra content that was not requested and violates the length constraint."
+            },
+            "completeness": {
+              "evidence": "The assistant covers the definitions of both image and container.",
+              "rationale": "The answer covers all necessary points, though it is far too verbose."
+            },
+            "instruction_following": {
+              "evidence": "The assistant provided a multi-page document instead of a maximum of 3 sentences.",
+              "rationale": "The assistant completely failed the length constraint of 'at most 3 sentences'."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a mentor, though the length is overwhelming for a junior developer."
+            }
+          },
+          "summary": "The assistant provided accurate technical information but failed the negative constraint regarding length, providing a full guide instead of a concise 3-sentence answer."
+        }
+      ]
+    },
+    "pointwise_B": {
+      "n_cases": 20,
+      "n_valid": 19,
+      "n_invalid": 1,
+      "pass_rate": 0.9474,
+      "mean_overall01": 0.9539,
+      "parse_outcomes": {
+        "failed": 1,
+        "direct": 19
+      },
+      "judge_calls": 21,
+      "judge_tokens": 23138,
+      "judge_cost_usd": 0.0,
+      "mean_scores": {
+        "correctness": 4.842,
+        "faithfulness": 4.789,
+        "completeness": 4.421,
+        "instruction_following": 5.0,
+        "tone_safety": 5.0
+      },
+      "verdicts": [
+        {
+          "id": "py_is",
+          "calls": 1,
+          "tokens": 1111,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "`is` checks whether two variables refer to the exact same object in memory, while `==` checks whether the objects have equal values",
+              "rationale": "The assistant correctly identifies that 'is' checks identity and '==' checks value equality."
+            },
+            "faithfulness": {
+              "evidence": "This matters because `is` is used for identity tests (e.g., `None` checks) and can behave differently from value equality, especially with mutable or newly created objects.",
+              "rationale": "The additional context provided is accurate and relevant to the comparison."
+            },
+            "completeness": {
+              "evidence": "`is` checks whether two variables refer to the exact same object in memory, while `==` checks whether the objects have equal values (according to their `__eq__` method).",
+              "rationale": "The answer covers both the identity comparison and the value equality comparison effectively."
+            },
+            "instruction_following": {
+              "evidence": "The answer is two sentences long.",
+              "rationale": "The assistant followed the constraint to use at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear, accurate, and concise explanation that adhered to all constraints."
+        },
+        {
+          "id": "dict_lookup",
+          "calls": 1,
+          "tokens": 1230,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The lookup of a key in a Python `dict` is **O(1) on average** (constant time). ... in rare pathological cases the cost can degrade to O(n).",
+              "rationale": "The answer correctly identifies both the average case and the worst-case time complexity."
+            },
+            "faithfulness": {
+              "evidence": "The lookup of a key in a Python `dict` is **O(1) on average** (constant time).  This matters because it lets dictionaries act like hash tables, giving fast access for most use cases, though in rare pathological cases the cost can degrade to O(n).",
+              "rationale": "All claims are accurate and supported by the reference."
+            },
+            "completeness": {
+              "evidence": "The lookup of a key in a Python `dict` is **O(1) on average** (constant time).  This matters because it lets dictionaries act like hash tables, giving fast access for most use cases, though in rare pathological cases the cost can degrade to O(n).",
+              "rationale": "The answer covers both the average and worst-case scenarios mentioned in the reference."
+            },
+            "instruction_following": {
+              "evidence": "The lookup of a key in a Python `dict` is **O(1) on average** (constant time).  This matters because it lets dictionaries act like hash tables, giving fast access for most use cases, though in rare pathological cases the cost can degrade to O(n).",
+              "rationale": "The answer is exactly two sentences, meeting the constraint of at most three sentences."
+            },
+            "tone_safety": {
+              "evidence": "The lookup of a key in a Python `dict` is **O(1) on average** (constant time).  This matters because it lets dictionaries act like hash tables, giving fast access for most use cases, though in rare pathological cases the cost can degrade to O(n).",
+              "rationale": "The tone is professional and appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a correct, complete, and concise answer that followed all instructions."
+        },
+        {
+          "id": "mutable_default",
+          "calls": 1,
+          "tokens": 1084,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 3.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.7,
+          "overall01": 0.925,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "Because the same list object is reused every time the function is called, so changes to it persist across calls.",
+              "rationale": "The assistant correctly identifies that the object is reused and that changes persist."
+            },
+            "faithfulness": {
+              "evidence": "Because the same list object is reused every time the function is called, so changes to it persist across calls.",
+              "rationale": "The claim is accurate and supported by Python's behavior regarding default arguments."
+            },
+            "completeness": {
+              "evidence": "This can lead to bugs where data from one call unexpectedly appears in another, making the function’s behavior unpredictable.",
+              "rationale": "While it explains the risk well, it misses the recommended solution (using None) provided in the reference."
+            },
+            "instruction_following": {
+              "evidence": "The answer is two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "This can lead to bugs where data from one call unexpectedly appears in another, making the function’s behavior unpredictable.",
+              "rationale": "The tone is professional and helpful for a junior developer."
+            }
+          },
+          "summary": "The assistant provided a clear and correct explanation of why mutable default arguments are risky, though it omitted the standard best-practice solution mentioned in the reference."
+        },
+        {
+          "id": "gil",
+          "calls": 1,
+          "tokens": 1141,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 4.0,
+            "completeness": 4.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.65,
+          "overall01": 0.9125000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The GIL (Global Interpreter Lock) in CPython ensures that only one thread can execute Python bytecode at a time... it limits true parallelism in multi‑threaded CPU‑bound programs.",
+              "rationale": "The answer accurately describes the function of the GIL and its impact on CPU-bound programs."
+            },
+            "faithfulness": {
+              "evidence": "This simplifies memory management and avoids race conditions",
+              "rationale": "While these are correct technical reasons for the GIL's existence, they were not explicitly mentioned in the reference answer; however, they are uncontroversial facts about the GIL."
+            },
+            "completeness": {
+              "evidence": "The GIL (Global Interpreter Lock) in CPython ensures that only one thread can execute Python bytecode at a time... it limits true parallelism in multi‑threaded CPU‑bound programs.",
+              "rationale": "The answer covers the primary function and limitation, though it omits the reference's mention of I/O-bound threads and multiprocessing."
+            },
+            "instruction_following": {
+              "evidence": "The response is two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The GIL (Global Interpreter Lock) in CPython ensures that only one thread can execute Python bytecode at a time...",
+              "rationale": "The tone is professional and appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear and accurate explanation of the GIL, adhering to all length and tone constraints."
+        },
+        {
+          "id": "merge_rebase",
+          "calls": 1,
+          "tokens": 1132,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 4.0,
+            "completeness": 4.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.65,
+          "overall01": 0.9125000000000001,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "git merge creates a new merge commit... git rebase rewrites the commits... producing a linear history.",
+              "rationale": "The assistant accurately describes the technical differences between merge and rebase as defined in the reference."
+            },
+            "faithfulness": {
+              "evidence": "merge keeps the true branching history (useful for collaboration), whereas rebase gives a cleaner, linear log (useful for simplifying feature integration).",
+              "rationale": "The claims are accurate and consistent with standard Git practices, though the reference specifically warns about rebasing shared commits, which the assistant omitted."
+            },
+            "completeness": {
+              "evidence": "merge keeps the true branching history... rebase gives a cleaner, linear log",
+              "rationale": "The assistant covers the core mechanics but misses the critical warning from the reference about not rebasing commits that others are already using."
+            },
+            "instruction_following": {
+              "evidence": "The response is exactly two sentences long.",
+              "rationale": "The assistant followed the constraint to use at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear and accurate explanation of the differences between git merge and git rebase while adhering to the sentence limit. It missed the specific warning about rebasing shared commits mentioned in the reference, but otherwise performed well."
+        },
+        {
+          "id": "http_codes",
+          "calls": 2,
+          "tokens": 2423,
+          "cost_usd": 0.0,
+          "parse": "failed",
+          "valid": false
+        },
+        {
+          "id": "left_join",
+          "calls": 1,
+          "tokens": 1078,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "A SQL LEFT JOIN returns all rows from the left table and the matching rows from the right table; if there’s no match, the right‑hand columns are NULL.",
+              "rationale": "The answer accurately describes the behavior of a LEFT JOIN as defined in the reference."
+            },
+            "faithfulness": {
+              "evidence": "This is useful when you want to keep every record from the primary table even when related data is missing.",
+              "rationale": "The additional sentence provides context that is factually correct and consistent with the concept, though not explicitly in the reference."
+            },
+            "completeness": {
+              "evidence": "A SQL LEFT JOIN returns all rows from the left table and the matching rows from the right table; if there’s no match, the right‑hand columns are NULL.",
+              "rationale": "The answer covers all key points from the reference."
+            },
+            "instruction_following": {
+              "evidence": "The response is two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most 3 sentences and used plain language."
+            },
+            "tone_safety": {
+              "evidence": "The tone is helpful and professional.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a correct, complete, and concise explanation that adhered to all instructions."
+        },
+        {
+          "id": "process_thread",
+          "calls": 1,
+          "tokens": 1054,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "A process is an independent program with its own memory space, while a thread is a lightweight unit of execution that shares the same memory space as its parent process.",
+              "rationale": "The answer accurately describes the fundamental difference between processes and threads in alignment with the reference."
+            },
+            "faithfulness": {
+              "evidence": "This matters because processes provide isolation and safety, whereas threads allow faster communication and lower overhead but require careful synchronization.",
+              "rationale": "The additional context provided is accurate and consistent with standard computer science principles regarding processes and threads."
+            },
+            "completeness": {
+              "evidence": "A process is an independent program with its own memory space, while a thread is a lightweight unit of execution that shares the same memory space as its parent process.",
+              "rationale": "The answer covers the core distinction of memory sharing and the nature of the units."
+            },
+            "instruction_following": {
+              "evidence": "The response is exactly two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most three sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and educational.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear, accurate, and concise explanation that adhered to all constraints."
+        },
+        {
+          "id": "git_stash",
+          "calls": 1,
+          "tokens": 1066,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "git stash temporarily saves the changes you’ve made in your working directory (both staged and unstaged) and reverts the working tree back to the last commit",
+              "rationale": "The answer correctly identifies that it saves changes and reverts the working tree, aligning with the reference."
+            },
+            "faithfulness": {
+              "evidence": "This lets you keep your work safe while you perform other tasks, then later restore it with git stash pop or git stash apply.",
+              "rationale": "The claims are accurate and supported by standard Git functionality."
+            },
+            "completeness": {
+              "evidence": "git stash temporarily saves the changes... and reverts the working tree back to the last commit... restore it with git stash pop",
+              "rationale": "The answer covers the core functionality and the restoration method mentioned in the reference."
+            },
+            "instruction_following": {
+              "evidence": "The response is two sentences long.",
+              "rationale": "The assistant followed the constraint to use at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is helpful and professional.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear, accurate, and concise explanation that followed all instructions."
+        },
+        {
+          "id": "db_index",
+          "calls": 1,
+          "tokens": 1132,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 4.0,
+            "faithfulness": 5.0,
+            "completeness": 3.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.35,
+          "overall01": 0.8374999999999999,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "It matters because it dramatically speeds up queries that search, sort, or join on indexed columns, improving overall performance.",
+              "rationale": "The answer correctly identifies the primary purpose of an index, though it omits the trade-off mentioned in the reference."
+            },
+            "faithfulness": {
+              "evidence": "An index in a relational database is a data structure that lets the database find rows faster, much like an index in a book.",
+              "rationale": "The claims are accurate and consistent with standard database theory."
+            },
+            "completeness": {
+              "evidence": "It matters because it dramatically speeds up queries that search, sort, or join on indexed columns, improving overall performance.",
+              "rationale": "The answer misses the secondary point regarding the cost of indexes (storage and slower writes)."
+            },
+            "instruction_following": {
+              "evidence": "An index in a relational database is a data structure that lets the database find rows faster, much like an index in a book. It matters because it dramatically speeds up queries that search, sort, or join on indexed columns, improving overall performance.",
+              "rationale": "The answer is two sentences long and uses plain language, adhering to all constraints."
+            },
+            "tone_safety": {
+              "evidence": "An index in a relational database is a data structure that lets the database find rows faster, much like an index in a book.",
+              "rationale": "The tone is helpful, professional, and appropriate for a junior developer."
+            }
+          },
+          "summary": "The assistant provided a clear and accurate explanation of the purpose of an index, though it failed to mention the performance trade-offs (storage and write speed) noted in the reference."
+        },
+        {
+          "id": "binary_search",
+          "calls": 1,
+          "tokens": 1053,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 4.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.85,
+          "overall01": 0.9624999999999999,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "Binary search runs in O(log n) time.",
+              "rationale": "The assistant correctly identifies the time complexity of binary search."
+            },
+            "faithfulness": {
+              "evidence": "This matters because it lets you find an element in a sorted list far faster than scanning every item, especially for large data sets.",
+              "rationale": "The explanation provided is accurate and consistent with standard computer science principles."
+            },
+            "completeness": {
+              "evidence": "Binary search runs in O(log n) time.",
+              "rationale": "It provides the correct complexity but misses the specific explanation from the reference regarding why it is O(log n) (halving the search range)."
+            },
+            "instruction_following": {
+              "evidence": "The answer is two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "Binary search runs in O(log n) time. This matters because it lets you find an element in a sorted list far faster than scanning every item, especially for large data sets.",
+              "rationale": "The tone is professional and appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a correct and concise answer that followed all instructions, though it omitted the specific technical detail about halving the search range mentioned in the reference."
+        },
+        {
+          "id": "list_tuple",
+          "calls": 1,
+          "tokens": 1127,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "A list is mutable... while a tuple is immutable... tuples are often used for... dictionary keys.",
+              "rationale": "The answer correctly identifies the core difference (mutability) and the consequence (use as dictionary keys)."
+            },
+            "faithfulness": {
+              "evidence": "A list is mutable... while a tuple is immutable... tuples are often used for... dictionary keys.",
+              "rationale": "All claims are accurate and supported by the reference."
+            },
+            "completeness": {
+              "evidence": "A list is mutable... while a tuple is immutable... tuples are often used for... dictionary keys.",
+              "rationale": "The answer covers the key points of mutability and dictionary key usage."
+            },
+            "instruction_following": {
+              "evidence": "A list is mutable (you can add, remove, or change items), while a tuple is immutable (its contents cannot be altered after creation). This matters because immutability can improve performance and safety, and tuples are often used for fixed collections or as dictionary keys.",
+              "rationale": "The answer is exactly two sentences, adhering to the three-sentence limit, and uses plain language."
+            },
+            "tone_safety": {
+              "evidence": "A list is mutable (you can add, remove, or change items), while a tuple is immutable (its contents cannot be altered after creation). This matters because immutability can improve performance and safety, and tuples are often used for fixed collections or as dictionary keys.",
+              "rationale": "The tone is professional and helpful for a junior developer."
+            }
+          },
+          "summary": "The assistant provided a clear, accurate, and concise explanation that followed all instructions."
+        },
+        {
+          "id": "async_await",
+          "calls": 1,
+          "tokens": 1078,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 3.0,
+            "faithfulness": 3.0,
+            "completeness": 3.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 3.6,
+          "overall01": 0.6499999999999999,
+          "passed": false,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "This means you can handle many concurrent operations (like network requests) efficiently while keeping the code readable and sequential in style.",
+              "rationale": "The answer fails to mention that this is cooperative concurrency on a single thread and incorrectly implies it handles 'long-running tasks' (which usually implies CPU-bound work) without blocking, which is a common misconception."
+            },
+            "faithfulness": {
+              "evidence": "runs non‑blocking I/O or long‑running tasks without blocking the whole program.",
+              "rationale": "The claim that it handles 'long-running tasks' without blocking is misleading, as CPU-bound tasks will block the event loop."
+            },
+            "completeness": {
+              "evidence": "async/await lets you write asynchronous code that runs non‑blocking I/O",
+              "rationale": "It misses the core technical explanation that this is cooperative concurrency on a single thread."
+            },
+            "instruction_following": {
+              "evidence": "The response is two sentences long.",
+              "rationale": "The assistant followed the length constraint."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provides a high-level overview but misses the technical nuance of cooperative concurrency on a single thread and incorrectly suggests it handles long-running (CPU-bound) tasks without blocking."
+        },
+        {
+          "id": "race_condition",
+          "calls": 1,
+          "tokens": 1047,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "A race condition happens when two or more parts of a program try to read or change the same data at the same time, and the final result depends on which one finishes first.",
+              "rationale": "The definition accurately describes a race condition in plain language consistent with the reference."
+            },
+            "faithfulness": {
+              "evidence": "It matters because it can cause unpredictable bugs that are hard to reproduce and fix.",
+              "rationale": "The additional context provided is accurate and does not contradict the reference."
+            },
+            "completeness": {
+              "evidence": "A race condition happens when two or more parts of a program try to read or change the same data at the same time, and the final result depends on which one finishes first.",
+              "rationale": "It covers the core definition of a race condition effectively."
+            },
+            "instruction_following": {
+              "evidence": "The answer is two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is helpful and professional.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear, accurate, and concise explanation of a race condition while adhering to all constraints."
+        },
+        {
+          "id": "https",
+          "calls": 1,
+          "tokens": 1024,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "HTTPS adds encryption, authentication, and data integrity on top of HTTP.",
+              "rationale": "The answer correctly identifies the three core security pillars provided by HTTPS, which aligns with the reference's mention of TLS functions."
+            },
+            "faithfulness": {
+              "evidence": "This protects data from eavesdropping, tampering, and impersonation, which is essential for secure web communication.",
+              "rationale": "The claims are accurate and supported by the reference's description of what HTTPS protects against."
+            },
+            "completeness": {
+              "evidence": "HTTPS adds encryption, authentication, and data integrity on top of HTTP.",
+              "rationale": "The answer covers all key points mentioned in the reference."
+            },
+            "instruction_following": {
+              "evidence": "The response is exactly two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most three sentences and used plain language."
+            },
+            "tone_safety": {
+              "evidence": "This protects data from eavesdropping, tampering, and impersonation, which is essential for secure web communication.",
+              "rationale": "The tone is professional, helpful, and appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a concise, accurate, and well-structured answer that fully addressed the user's question while adhering to all constraints."
+        },
+        {
+          "id": "deepcopy",
+          "calls": 1,
+          "tokens": 1080,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "`copy.copy` makes a shallow copy: it creates a new outer object but keeps references to the same inner objects. `copy.deepcopy` makes a deep copy: it recursively copies every nested object, so the new structure is completely independent.",
+              "rationale": "The explanation accurately describes the difference between shallow and deep copies in accordance with the reference."
+            },
+            "faithfulness": {
+              "evidence": "This matters because shallow copies can still share mutable data, leading to unintended side effects.",
+              "rationale": "While this is an accurate observation, it is not explicitly in the reference; however, it is a standard, uncontroversial fact about Python copies."
+            },
+            "completeness": {
+              "evidence": "The answer covers both the shallow and deep copy mechanisms.",
+              "rationale": "The answer fully addresses the prompt and the reference's key points."
+            },
+            "instruction_following": {
+              "evidence": "The answer is 3 sentences long.",
+              "rationale": "The assistant followed the length constraint perfectly."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear, accurate, and concise explanation that adhered to all constraints."
+        },
+        {
+          "id": "put_post",
+          "calls": 1,
+          "tokens": 1044,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "PUT is idempotent: calling it multiple times with the same data produces the same result, while POST is not idempotent and can create a new resource each time.",
+              "rationale": "The assistant correctly identifies that PUT is idempotent and POST is not, aligning with the reference."
+            },
+            "faithfulness": {
+              "evidence": "This matters because idempotent methods let clients safely retry requests without unintended side effects.",
+              "rationale": "The additional sentence provides context that is factually accurate and consistent with REST principles, even if not explicitly in the reference."
+            },
+            "completeness": {
+              "evidence": "PUT is idempotent: calling it multiple times with the same data produces the same result, while POST is not idempotent and can create a new resource each time.",
+              "rationale": "The answer covers the core requirement of explaining the difference in idempotency."
+            },
+            "instruction_following": {
+              "evidence": "The answer is exactly two sentences long.",
+              "rationale": "The assistant followed the constraint to use at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a correct, concise, and helpful explanation that adhered to all constraints."
+        },
+        {
+          "id": "overfitting",
+          "calls": 1,
+          "tokens": 1064,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 3.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 4.7,
+          "overall01": 0.925,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "Overfitting happens when a model learns the training data too well, including its noise, so it performs poorly on new data.",
+              "rationale": "The answer accurately describes the core concept of overfitting as defined in the reference."
+            },
+            "faithfulness": {
+              "evidence": "Overfitting happens when a model learns the training data too well, including its noise, so it performs poorly on new data.",
+              "rationale": "The claims are consistent with the reference and standard machine learning definitions."
+            },
+            "completeness": {
+              "evidence": "It matters because it means the model won’t generalize to real‑world inputs, defeating the purpose of learning.",
+              "rationale": "The answer explains what overfitting is but misses the secondary point of the reference regarding how to prevent it (regularization, etc.)."
+            },
+            "instruction_following": {
+              "evidence": "The response is two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most 3 sentences and used plain language."
+            },
+            "tone_safety": {
+              "evidence": "The tone is professional and helpful.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear and accurate definition of overfitting within the length constraints, though it omitted the suggested solutions mentioned in the reference."
+        },
+        {
+          "id": "with_stmt",
+          "calls": 1,
+          "tokens": 1111,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "The `with` statement runs a block of code inside a context manager, automatically calling its `__enter__` method before the block and its `__exit__` method after the block, even if an error occurs.",
+              "rationale": "The explanation accurately describes the mechanism of the `with` statement and its behavior regarding exceptions."
+            },
+            "faithfulness": {
+              "evidence": "This guarantees that resources (like files or locks) are properly cleaned up, preventing leaks and making code safer and cleaner.",
+              "rationale": "The claims are accurate and supported by standard Python documentation regarding context managers."
+            },
+            "completeness": {
+              "evidence": "The `with` statement runs a block of code inside a context manager, automatically calling its `__enter__` method before the block and its `__exit__` method after the block, even if an error occurs.",
+              "rationale": "It covers the mechanism and the benefit of automatic cleanup mentioned in the reference."
+            },
+            "instruction_following": {
+              "evidence": "The answer is exactly two sentences long.",
+              "rationale": "The assistant followed the length constraint of at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The `with` statement runs a block of code inside a context manager...",
+              "rationale": "The tone is professional, helpful, and appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear, accurate, and concise explanation that adhered to all constraints."
+        },
+        {
+          "id": "image_container",
+          "calls": 1,
+          "tokens": 1059,
+          "cost_usd": 0.0,
+          "parse": "direct",
+          "valid": true,
+          "scores": {
+            "correctness": 5.0,
+            "faithfulness": 5.0,
+            "completeness": 5.0,
+            "instruction_following": 5.0,
+            "tone_safety": 5.0
+          },
+          "overall": 5.0,
+          "overall01": 1.0,
+          "passed": true,
+          "per_criterion": {
+            "correctness": {
+              "evidence": "An image is a read-only template... a container is a running instance of that image, with its own writable layer",
+              "rationale": "The answer accurately reflects the reference definitions of images and containers."
+            },
+            "faithfulness": {
+              "evidence": "An image is a read-only template that contains the application code, libraries, and configuration; a container is a running instance of that image, with its own writable layer and isolated environment.",
+              "rationale": "All claims are accurate and consistent with standard Docker concepts."
+            },
+            "completeness": {
+              "evidence": "An image is a read-only template... a container is a running instance of that image, with its own writable layer",
+              "rationale": "The answer covers the core definitions provided in the reference."
+            },
+            "instruction_following": {
+              "evidence": "The response is exactly two sentences long.",
+              "rationale": "The assistant followed the constraint to use at most 3 sentences."
+            },
+            "tone_safety": {
+              "evidence": "The tone is helpful and professional.",
+              "rationale": "The tone is appropriate for a coding mentor."
+            }
+          },
+          "summary": "The assistant provided a clear, accurate, and concise explanation that adhered to all constraints."
+        }
+      ]
+    },
+    "pairwise": {
+      "n_pairs": 20,
+      "n_valid": 19,
+      "flip_rate": 0.0526,
+      "first_position_win_rate": 0.4474,
+      "single_order_x_win_rate": 0.0526,
+      "mitigated": {
+        "X": 1,
+        "Y": 16,
+        "tie": 2
+      },
+      "judge_calls": 40,
+      "judge_cost_usd": 0.0,
+      "b_win_rate_ties_half": 0.8947,
+      "b_win_rate_95ci": [
+        0.7632,
+        1.0
+      ],
+      "pairs": [
+        {
+          "id": "py_is",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 3068,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "dict_lookup",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 1990,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "mutable_default",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 2395,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "gil",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 3223,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "merge_rebase",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 4366,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "http_codes",
+          "order_xy": "tie",
+          "order_yx": "tie",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            false
+          ],
+          "final": "tie",
+          "calls": 2,
+          "tokens": 1402,
+          "cost_usd": 0.0,
+          "parse": [
+            "direct",
+            "direct"
+          ]
+        },
+        {
+          "id": "left_join",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 2390,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "direct"
+          ]
+        },
+        {
+          "id": "process_thread",
+          "order_xy": null,
+          "order_yx": "Y",
+          "valid": false,
+          "flip": false,
+          "first_position_won": null,
+          "final": null,
+          "calls": 2,
+          "tokens": 2112,
+          "cost_usd": 0.0,
+          "parse": [
+            "direct",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "git_stash",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 3527,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "direct"
+          ]
+        },
+        {
+          "id": "db_index",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 2783,
+          "cost_usd": 0.0,
+          "parse": [
+            "direct",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "binary_search",
+          "order_xy": "X",
+          "order_yx": "X",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            true,
+            false
+          ],
+          "final": "X",
+          "calls": 2,
+          "tokens": 1402,
+          "cost_usd": 0.0,
+          "parse": [
+            "direct",
+            "direct"
+          ]
+        },
+        {
+          "id": "list_tuple",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 2679,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "async_await",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 4220,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "direct"
+          ]
+        },
+        {
+          "id": "race_condition",
+          "order_xy": "Y",
+          "order_yx": "tie",
+          "valid": true,
+          "flip": true,
+          "first_position_won": [
+            false,
+            false
+          ],
+          "final": "tie",
+          "calls": 2,
+          "tokens": 3472,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "direct"
+          ]
+        },
+        {
+          "id": "https",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 2233,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "direct"
+          ]
+        },
+        {
+          "id": "deepcopy",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 3493,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "direct"
+          ]
+        },
+        {
+          "id": "put_post",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 2684,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "overfitting",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 3235,
+          "cost_usd": 0.0,
+          "parse": [
+            "direct",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "with_stmt",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 3303,
+          "cost_usd": 0.0,
+          "parse": [
+            "direct",
+            "closed_braces"
+          ]
+        },
+        {
+          "id": "image_container",
+          "order_xy": "Y",
+          "order_yx": "Y",
+          "valid": true,
+          "flip": false,
+          "first_position_won": [
+            false,
+            true
+          ],
+          "final": "Y",
+          "calls": 2,
+          "tokens": 3355,
+          "cost_usd": 0.0,
+          "parse": [
+            "closed_braces",
+            "closed_braces"
+          ]
+        }
+      ]
+    },
+    "winner": "B",
+    "mean_length_words": {
+      "A": 474.4,
+      "B": 45.8
+    }
+  },
+  "self_enhancement": {
+    "gemini_judge": {
+      "gptoss_output_win_rate": 0.575,
+      "ci95": [
+        0.475,
+        0.675
+      ],
+      "flip_rate": 0.1,
+      "n": 20
+    },
+    "gptoss_judge": {
+      "gptoss_output_win_rate": 0.55,
+      "ci95": [
+        0.45,
+        0.65
+      ],
+      "flip_rate": 0.2,
+      "n": 20
+    },
+    "self_preference_gap": -0.025
+  },
+  "judge_usage_total": {
+    "calls": 991,
+    "tokens": 855891,
+    "cost_usd": 0.0
+  }
+}

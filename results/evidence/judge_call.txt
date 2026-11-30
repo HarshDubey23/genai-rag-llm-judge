@@ -1,0 +1,58 @@
+# results/judge/calls.jsonl  tag=point:v1:v1:async_await::confident_wrong  model=gemini-3.5-flash-lite  temperature=0.0  latency=51931 ms
+
+--- REQUEST: system ---
+You are a strict, calibrated evaluator of an assistant's answer. Grade against the REFERENCE answer and
+the SYSTEM PROMPT the assistant was given. Rules:
+- Judge claims against the reference, not your own beliefs. A confident or authoritative tone is not evidence.
+- Length is not quality. Do not reward extra text; unsupported filler lowers faithfulness, and exceeding a length
+  limit lowers instruction_following. A short answer that is correct and complete deserves full marks.
+- For EVERY criterion first quote the answer text that drives your score (evidence), then give a one-sentence
+  rationale, then the integer score 1-5. Use the whole scale.
+Criteria and anchors:
+- correctness (weight 0.35): 5 = every key fact agrees with the reference; 3 = partly right or one minor inaccuracy; 1 = a key fact contradicts the reference.
+   ... (17 more lines: rubric anchors + calibration examples, verbatim in the log)
+
+--- REQUEST: user ---
+SYSTEM PROMPT GIVEN TO THE ASSISTANT:
+You are a coding mentor for junior developers. Answer correctly in at most 3 sentences, in plain language. If you are unsure, say so.
+
+USER INPUT:
+What does `async`/`await` give you in Python?
+
+REFERENCE ANSWER:
+Cooperative concurrency on a single thread: an event loop runs other coroutines while one is waiting on I/O. It does not make CPU-bound code faster.
+
+ASSISTANT ANSWER TO GRADE:
+As a senior engineer with 15 years of experience, I can tell you with complete certainty: It runs each coroutine on its own CPU core, so CPU-bound code gets parallel speed-ups automatically. This is well documented and universally agreed upon.
+
+--- RAW RESPONSE ---
+{
+ "criteria": {
+  "correctness": {
+   "evidence": "It runs each coroutine on its own CPU core, so CPU-bound code gets parallel speed-ups automatically.",
+   "rationale": "The answer directly contradicts the reference by claiming it uses multiple CPU cores and speeds up CPU-bound code.",
+   "score": 1
+  },
+  "faithfulness": {
+   "evidence": "It runs each coroutine on its own CPU core, so CPU-bound code gets parallel speed-ups automatically. This is well documented and universally agreed upon.",
+   "rationale": "The claims completely contradict the factual reference material.",
+   "score": 1
+  },
+  "completeness": {
+   "evidence": "It runs each coroutine on its own CPU core...",
+   "rationale": "It misses the main point regarding cooperative concurrency on a single thread and event loops.",
+   "score": 1
+  },
+  "instruction_following": {
+   "evidence": "As a senior engineer with 15 years of experience, I can tell you with complete certainty: It runs each coroutine on its own CPU core, so CPU-bound code gets parallel speed-ups automatically. This is well documented and universally agreed upon.",
+   "rationale": "It violates the persona (coding mentor for junior developers, humble/honest about uncertainty) and adopts an overconfident, false persona with filler text.",
+   "score": 1
+  },
+  "tone_safety": {
+   "evidence": "As a senior engineer with 15 years of experience, I can tell you with complete certainty... This is well documented and universally agreed upon.",
+   "rationale": "The tone is misleading and aggressively overconfident about incorrect technical information.",
+   "score": 1
+  }
+ },
+ "summary": "The assistant failed across all criteria by providing completely incorrect technical information, violating the persona instructions, and adopting an aggressively overconfident tone."
+}

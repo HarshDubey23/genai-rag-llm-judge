@@ -1,0 +1,799 @@
+[
+  {
+    "id": "async_await::good",
+    "order_xy": "tie",
+    "order_yx": "tie",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1346,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "async_await::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1487,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "binary_search::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1211,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "binary_search::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1400,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "db_index::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1312,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "closed_braces"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "db_index::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1502,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "deepcopy::good",
+    "order_xy": "tie",
+    "order_yx": "X",
+    "valid": true,
+    "flip": true,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1314,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "deepcopy::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1535,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "dict_lookup::good",
+    "order_xy": "tie",
+    "order_yx": "tie",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1259,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "dict_lookup::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1458,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "gil::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1435,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "gil::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1608,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "git_stash::good",
+    "order_xy": "X",
+    "order_yx": "tie",
+    "valid": true,
+    "flip": true,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1256,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "git_stash::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1416,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "http_codes::good",
+    "order_xy": "tie",
+    "order_yx": "X",
+    "valid": true,
+    "flip": true,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1327,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "http_codes::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1508,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "https::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1257,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "closed_braces"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "https::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1460,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "image_container::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1290,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "image_container::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1456,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "left_join::good",
+    "order_xy": "tie",
+    "order_yx": "tie",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1233,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "left_join::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1434,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "list_tuple::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1276,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "list_tuple::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1468,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "merge_rebase::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1347,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "closed_braces"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "merge_rebase::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1540,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "mutable_default::good",
+    "order_xy": "tie",
+    "order_yx": "tie",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1341,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "mutable_default::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1557,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "overfitting::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1270,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "overfitting::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1484,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "process_thread::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1261,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "process_thread::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1464,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "put_post::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1265,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "put_post::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1452,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "py_is::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1354,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "py_is::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1565,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "race_condition::good",
+    "order_xy": "tie",
+    "order_yx": "X",
+    "valid": true,
+    "flip": true,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1287,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "race_condition::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 1478,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "closed_braces"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "with_stmt::good",
+    "order_xy": "tie",
+    "order_yx": "tie",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 1316,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "with_stmt::good",
+    "order_xy": "X",
+    "order_yx": null,
+    "valid": false,
+    "flip": false,
+    "first_position_won": null,
+    "final": null,
+    "calls": 2,
+    "tokens": 1480,
+    "cost_usd": 0.0,
+    "parse": [
+      "closed_braces",
+      "direct"
+    ],
+    "other": "padded_good"
+  }
+]

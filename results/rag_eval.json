@@ -1,0 +1,1080 @@
+{
+  "config": {
+    "k": 5,
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "dim": 384,
+    "chunk_tokens": 200,
+    "chunk_overlap": 40,
+    "min_score": 0.3,
+    "gen_model": "openai/gpt-oss-20b",
+    "judge_model": "qwen/qwen3.8-27b",
+    "store": "LanceDB (embedded, local disk)"
+  },
+  "corpus": {
+    "files": 6,
+    "vectors": 280
+  },
+  "questions": {
+    "total": 28,
+    "answerable": 23
+  },
+  "storage": {
+    "bytes_per_vector": 2330,
+    "vector_bytes": 1536,
+    "mean_text_and_metadata_bytes": 794,
+    "lancedb_dir_bytes": 738824,
+    "note": "dir size includes version manifests of a tiny table"
+  },
+  "retrieval": {
+    "hybrid": {
+      "hit": 0.7826,
+      "recall": 0.6312,
+      "rr": 0.6493,
+      "ndcg": 0.5983,
+      "precision": 0.2,
+      "ctx_precision": 0.6435
+    },
+    "dense_only": {
+      "hit": 0.6522,
+      "recall": 0.4993,
+      "rr": 0.4674,
+      "ndcg": 0.4252,
+      "precision": 0.1565,
+      "ctx_precision": 0.4638
+    },
+    "hybrid_with_doc_type_filter": {
+      "hit": 0.8261,
+      "recall": 0.7181,
+      "rr": 0.7391,
+      "ndcg": 0.6989,
+      "precision": 0.2174,
+      "ctx_precision": 0.7355
+    },
+    "hit_at": {
+      "hybrid": {
+        "1": 0.6087,
+        "3": 0.6522,
+        "5": 0.7826,
+        "10": 0.913
+      },
+      "dense": {
+        "1": 0.3478,
+        "3": 0.5217,
+        "5": 0.6522,
+        "10": 0.7826
+      }
+    },
+    "per_question": [
+      {
+        "id": "q01",
+        "n_relevant": 2,
+        "ranked": [
+          "chokepoints_paper.pdf#6",
+          "chokepoints_paper.pdf#134",
+          "chokepoints_README.md#24",
+          "chokepoints_paper.pdf#140",
+          "chokepoints_paper.pdf#63"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q02",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#6",
+          "wiki_Retrieval-augmented_generation.html#4",
+          "wiki_Retrieval-augmented_generation.html#5",
+          "chokepoints_README.md#50",
+          "chokepoints_README.md#51"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q03",
+        "n_relevant": 2,
+        "ranked": [
+          "chokepoints_paper.pdf#3",
+          "chokepoints_README.md#11",
+          "chokepoints_README.md#5",
+          "chokepoints_README.md#6",
+          "chokepoints_paper.pdf#70"
+        ],
+        "hit": 1.0,
+        "recall": 0.5,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q04",
+        "n_relevant": 3,
+        "ranked": [
+          "chokepoints_README.md#0",
+          "chokepoints_README.md#14",
+          "chokepoints_paper.pdf#13",
+          "chokepoints_paper.pdf#79",
+          "chokepoints_paper.pdf#80"
+        ],
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "rr": 1.0,
+        "ndcg": 0.46927872602275644,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q05",
+        "n_relevant": 5,
+        "ranked": [
+          "chokepoints_paper.pdf#1",
+          "chokepoints_README.md#3",
+          "chokepoints_README.md#4",
+          "chokepoints_README.md#5",
+          "chokepoints_paper.pdf#0"
+        ],
+        "hit": 1.0,
+        "recall": 0.6,
+        "rr": 1.0,
+        "ndcg": 0.7227265726449519,
+        "precision": 0.6,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q06",
+        "n_relevant": 4,
+        "ranked": [
+          "chokepoints_paper.pdf#7",
+          "chokepoints_paper.pdf#6",
+          "chokepoints_paper.pdf#99",
+          "chokepoints_paper.pdf#108",
+          "chokepoints_paper.pdf#118"
+        ],
+        "hit": 1.0,
+        "recall": 0.25,
+        "rr": 0.2,
+        "ndcg": 0.15101961822780524,
+        "precision": 0.2,
+        "ctx_precision": 0.2
+      },
+      {
+        "id": "q07",
+        "n_relevant": 3,
+        "ranked": [
+          "chokepoints_paper.pdf#107",
+          "chokepoints_paper.pdf#30",
+          "chokepoints_README.md#4",
+          "chokepoints_paper.pdf#8",
+          "chokepoints_paper.pdf#31"
+        ],
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.23463936301137822,
+        "precision": 0.2,
+        "ctx_precision": 0.3333333333333333
+      },
+      {
+        "id": "q08",
+        "n_relevant": 2,
+        "ranked": [
+          "chokepoints_README.md#37",
+          "chokepoints_paper.pdf#15",
+          "chokepoints_paper.pdf#109",
+          "chokepoints_README.md#38",
+          "chokepoints_paper.pdf#3"
+        ],
+        "hit": 1.0,
+        "recall": 0.5,
+        "rr": 0.2,
+        "ndcg": 0.23719771276929622,
+        "precision": 0.2,
+        "ctx_precision": 0.2
+      },
+      {
+        "id": "q09",
+        "n_relevant": 1,
+        "ranked": [
+          "chokepoints_paper.pdf#62",
+          "chokepoints_paper.pdf#4",
+          "chokepoints_README.md#5",
+          "chokepoints_README.md#3",
+          "chokepoints_README.md#21"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "precision": 0.2,
+        "ctx_precision": 0.2
+      },
+      {
+        "id": "q10",
+        "n_relevant": 1,
+        "ranked": [
+          "chokepoints_README.md#12",
+          "chokepoints_paper.pdf#15",
+          "chokepoints_paper.pdf#104",
+          "chokepoints_paper.pdf#16",
+          "chokepoints_paper.pdf#110"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q11",
+        "n_relevant": 1,
+        "ranked": [
+          "chokepoints_README.md#16",
+          "chokepoints_README.md#37",
+          "chokepoints_paper.pdf#17",
+          "chokepoints_paper.pdf#11",
+          "chokepoints_README.md#6"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q12",
+        "n_relevant": 1,
+        "ranked": [
+          "METHODOLOGY.md#3",
+          "chokepoints_paper.pdf#24",
+          "chokepoints_README.md#3",
+          "chokepoints_paper.pdf#18",
+          "chokepoints_paper.pdf#75"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q13",
+        "n_relevant": 1,
+        "ranked": [
+          "METHODOLOGY.md#8",
+          "METHODOLOGY.md#6",
+          "METHODOLOGY.md#9",
+          "BENCHMARKS.md#6",
+          "chokepoints_paper.pdf#31"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q14",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#10",
+          "wiki_Retrieval-augmented_generation.html#4",
+          "chokepoints_paper.pdf#30",
+          "wiki_Retrieval-augmented_generation.html#7",
+          "wiki_Retrieval-augmented_generation.html#12"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q15",
+        "n_relevant": 2,
+        "ranked": [
+          "BENCHMARKS.md#7",
+          "BENCHMARKS.md#6",
+          "chokepoints_README.md#55",
+          "chokepoints_README.md#56",
+          "BENCHMARKS.md#0"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q16",
+        "n_relevant": 3,
+        "ranked": [
+          "METHODOLOGY.md#3",
+          "BENCHMARKS.md#4",
+          "chokepoints_paper.pdf#24",
+          "BENCHMARKS.md#3",
+          "METHODOLOGY.md#2"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 0.9469024295259745,
+        "precision": 0.6,
+        "ctx_precision": 0.8666666666666667
+      },
+      {
+        "id": "q17",
+        "n_relevant": 2,
+        "ranked": [
+          "BENCHMARKS.md#5",
+          "METHODOLOGY.md#3",
+          "BENCHMARKS.md#4",
+          "chokepoints_paper.pdf#43",
+          "chokepoints_README.md#55"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.4,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q18",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#0",
+          "wiki_Retrieval-augmented_generation.html#23",
+          "wiki_Retrieval-augmented_generation.html#4",
+          "wiki_Retrieval-augmented_generation.html#24",
+          "wiki_Retrieval-augmented_generation.html#2"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q19",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#3",
+          "wiki_Retrieval-augmented_generation.html#4",
+          "wiki_Retrieval-augmented_generation.html#1",
+          "wiki_Retrieval-augmented_generation.html#13",
+          "chokepoints_README.md#57"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q20",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#2",
+          "wiki_Retrieval-augmented_generation.html#15",
+          "BENCHMARKS.md#5",
+          "wiki_Retrieval-augmented_generation.html#21",
+          "wiki_Vector_database.html#12"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q21",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Vector_database.html#3",
+          "wiki_Vector_database.html#5",
+          "wiki_Vector_database.html#8",
+          "wiki_Vector_database.html#4",
+          "wiki_Vector_database.html#7"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q22",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Vector_database.html#4",
+          "wiki_Vector_database.html#5",
+          "wiki_Vector_database.html#3",
+          "wiki_Retrieval-augmented_generation.html#7",
+          "wiki_Vector_database.html#8"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q23",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Vector_database.html#5",
+          "wiki_Vector_database.html#8",
+          "wiki_Retrieval-augmented_generation.html#7",
+          "wiki_Vector_database.html#3",
+          "wiki_Vector_database.html#22"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      }
+    ]
+  },
+  "top1_dense_score": {
+    "answerable": [
+      0.3547,
+      0.3727,
+      0.4306,
+      0.4555,
+      0.4663,
+      0.5098,
+      0.5152,
+      0.5239,
+      0.527,
+      0.5343,
+      0.5474,
+      0.5701,
+      0.5791,
+      0.5873,
+      0.6076,
+      0.6318,
+      0.6358,
+      0.6411,
+      0.656,
+      0.6649,
+      0.683,
+      0.6837,
+      0.7061
+    ],
+    "unanswerable": [
+      0.1395,
+      0.2039,
+      0.3138,
+      0.3563,
+      0.3747
+    ]
+  },
+  "latency_retrieval": {
+    "hybrid": {
+      "n": 560,
+      "p50_ms": 46.12,
+      "p95_ms": 51.4,
+      "mean_ms": 46.27
+    },
+    "dense": {
+      "n": 560,
+      "p50_ms": 33.22,
+      "p95_ms": 37.87,
+      "mean_ms": 33.44
+    }
+  },
+  "answers": {
+    "faithfulness_mean": 1.0,
+    "fully_faithful_rate": 1,
+    "answer_relevance_mean_0to1": 1.0,
+    "answer_relevance_mean_1to5": 5,
+    "n_judged": 20,
+    "em": 0.0,
+    "f1": 0.2724,
+    "unanswerable_correctly_abstained": "5/5",
+    "answerable_wrongly_abstained": "3/23",
+    "judge_parse": {
+      "direct": 20
+    },
+    "e2e_p50_ms": 7278.8,
+    "e2e_p95_ms": 55721.2,
+    "gen_cost_usd_total": 0.0,
+    "judge_cost_usd_total": 0.0,
+    "per_question": [
+      {
+        "id": "q01",
+        "answerable": true,
+        "abstained": true,
+        "answer": "I could not find this in the indexed documents.",
+        "gold": "125,832",
+        "citations": [],
+        "em": 0.0,
+        "f1": 0.0,
+        "total_ms": 1387.5,
+        "gen_tokens": 1220,
+        "gen_cost_usd": 0.0
+      },
+      {
+        "id": "q02",
+        "answerable": true,
+        "abstained": true,
+        "answer": "I could not find this in the indexed documents.",
+        "gold": "RAGTruth with Llama-2-7B",
+        "citations": [],
+        "em": 0.0,
+        "f1": 0.0,
+        "total_ms": 1589.5,
+        "gen_tokens": 1215,
+        "gen_cost_usd": 0.0
+      },
+      {
+        "id": "q03",
+        "answerable": true,
+        "abstained": true,
+        "answer": "I could not find this in the indexed documents.",
+        "gold": "1.77x versus 1.36x the base model",
+        "citations": [],
+        "em": 0.0,
+        "f1": 0.0,
+        "total_ms": 1305.1,
+        "gen_tokens": 1201,
+        "gen_cost_usd": 0.0
+      },
+      {
+        "id": "q04",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The authors are affiliated with the Dept. of CSE (AI&ML), KIET Group of Institutions. [1]",
+        "gold": "KIET Group of Institutions, Ghaziabad",
+        "citations": [
+          "chokepoints_README.md#0"
+        ],
+        "em": 0.0,
+        "f1": 0.47058823529411764,
+        "total_ms": 1534.8,
+        "gen_tokens": 1251,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1325
+      },
+      {
+        "id": "q05",
+        "answerable": true,
+        "abstained": false,
+        "answer": "A process reward model finds **73 %** of human‑first errors but only **45 %** of decisive steps on ChokeBench. [2][3]",
+        "gold": "73% of human first errors but only 45% of decisive steps",
+        "citations": [
+          "chokepoints_README.md#3",
+          "chokepoints_README.md#4"
+        ],
+        "em": 0.0,
+        "f1": 0.6666666666666666,
+        "total_ms": 1543.8,
+        "gen_tokens": 1268,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 2,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1388
+      },
+      {
+        "id": "q06",
+        "answerable": true,
+        "abstained": false,
+        "answer": "Plain restart recovers about 44–66 % of failed maths solutions within four attempts’ compute. [1][2]",
+        "gold": "44-66%",
+        "citations": [
+          "chokepoints_paper.pdf#7",
+          "chokepoints_paper.pdf#6"
+        ],
+        "em": 0.0,
+        "f1": 0.0,
+        "total_ms": 1124.2,
+        "gen_tokens": 1290,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1400
+      },
+      {
+        "id": "q07",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The AUROC for predicting an early failure using only the question text and the model (question + model) is **0.588** [4].",
+        "gold": "0.588",
+        "citations": [
+          "chokepoints_paper.pdf#8"
+        ],
+        "em": 0.0,
+        "f1": 0.125,
+        "total_ms": 53264.5,
+        "gen_tokens": 1344,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1494
+      },
+      {
+        "id": "q08",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The RAG hallucination judge’s agreement with people is Cohen’s κ = 0.219. [2][5]",
+        "gold": "kappa = 0.219",
+        "citations": [
+          "chokepoints_paper.pdf#15",
+          "chokepoints_paper.pdf#3"
+        ],
+        "em": 0.0,
+        "f1": 0.16666666666666669,
+        "total_ms": 7254.6,
+        "gen_tokens": 1278,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1353
+      },
+      {
+        "id": "q09",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The verifier used was the Qwen2.5‑Math‑PRM‑7B, which re‑validated to a ProcessBench F1 of 73.2 %[5].",
+        "gold": "Qwen2.5-Math-PRM-7B with F1 73.2",
+        "citations": [
+          "chokepoints_README.md#21"
+        ],
+        "em": 0.0,
+        "f1": 0.26666666666666666,
+        "total_ms": 7286.3,
+        "gen_tokens": 1264,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 2,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1367
+      },
+      {
+        "id": "q10",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The DRA loop is predicted to reduce the delivered hallucination rate to about **26.6 %** (confidence interval [21.0 %, 32.2 %]) when using human‑labelled data. [4]",
+        "gold": "26.6%",
+        "citations": [
+          "chokepoints_paper.pdf#16"
+        ],
+        "em": 0.0,
+        "f1": 0.09523809523809523,
+        "total_ms": 12584.5,
+        "gen_tokens": 1347,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 3,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1489
+      },
+      {
+        "id": "q11",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The measured gain of the detector‑gated loop was **32.6 points** under a related grader (one that shares the detector’s training data) and **1.7 points** (not statistically significant) under an independent grader. [1][2][3]",
+        "gold": "+32.6 points versus +1.7 points",
+        "citations": [
+          "chokepoints_README.md#16",
+          "chokepoints_README.md#37",
+          "chokepoints_paper.pdf#17"
+        ],
+        "em": 0.0,
+        "f1": 0.25806451612903225,
+        "total_ms": 6243.4,
+        "gen_tokens": 1128,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 4,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1326
+      },
+      {
+        "id": "q12",
+        "answerable": true,
+        "abstained": false,
+        "answer": "ProcessBench contains 3,400 step‑segmented traces from 12 open‑source generator models. [2]",
+        "gold": "3,400 traces from 12 generator models",
+        "citations": [
+          "chokepoints_paper.pdf#24"
+        ],
+        "em": 0.0,
+        "f1": 0.7499999999999999,
+        "total_ms": 5117.2,
+        "gen_tokens": 1267,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 2,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1397
+      },
+      {
+        "id": "q13",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The five independent grouped splits in experiment E3 use the random seeds 42, 1, 2, 3, and 4. [1]",
+        "gold": "42, 1, 2, 3, 4",
+        "citations": [
+          "METHODOLOGY.md#8"
+        ],
+        "em": 0.0,
+        "f1": 0.47619047619047616,
+        "total_ms": 6040.8,
+        "gen_tokens": 1278,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1425
+      },
+      {
+        "id": "q14",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The lexical representation uses TF‑IDF with both unigrams and bigrams [3].",
+        "gold": "uni+bigrams, max 20,000 features, min_df 2",
+        "citations": [
+          "chokepoints_paper.pdf#30"
+        ],
+        "em": 0.0,
+        "f1": 0.0,
+        "total_ms": 33243.5,
+        "gen_tokens": 1251,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1301
+      },
+      {
+        "id": "q15",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The `hendrycks/competition_math` dataset was taken down and is flagged as `disabled` on Hugging Face, so its data is no longer available for use. [1]",
+        "gold": "It is disabled on the Hugging Face Hub; the data was taken down",
+        "citations": [
+          "BENCHMARKS.md#7"
+        ],
+        "em": 0.0,
+        "f1": 0.5454545454545455,
+        "total_ms": 10114.3,
+        "gen_tokens": 1201,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 3,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1355
+      },
+      {
+        "id": "q16",
+        "answerable": true,
+        "abstained": false,
+        "answer": "521 rows contain a process error but still reach a correct final answer. [2]",
+        "gold": "521",
+        "citations": [
+          "BENCHMARKS.md#4"
+        ],
+        "em": 0.0,
+        "f1": 0.16666666666666669,
+        "total_ms": 29076.9,
+        "gen_tokens": 1232,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1359
+      },
+      {
+        "id": "q17",
+        "answerable": true,
+        "abstained": false,
+        "answer": "The BIG‑Bench Mistake traces were generated by PaLM 2‑L (Unicorn) and there are 2,186 traces in total. [1]",
+        "gold": "PaLM 2-L, 2,186 traces",
+        "citations": [
+          "BENCHMARKS.md#5"
+        ],
+        "em": 0.0,
+        "f1": 0.3,
+        "total_ms": 5253.5,
+        "gen_tokens": 1269,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 2,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1428
+      },
+      {
+        "id": "q18",
+        "answerable": true,
+        "abstained": false,
+        "answer": "Retrieval‑augmented generation was first proposed in 2020[1].",
+        "gold": "2020",
+        "citations": [
+          "wiki_Retrieval-augmented_generation.html#0"
+        ],
+        "em": 0.0,
+        "f1": 0.25,
+        "total_ms": 102397.8,
+        "gen_tokens": 1287,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1389
+      },
+      {
+        "id": "q19",
+        "answerable": true,
+        "abstained": false,
+        "answer": "Prompt stuffing in RAG refers to adding extra relevant context to the user’s input prompt so that the model prioritizes this supplied data over its pre‑trained knowledge. This technique gives the LLM key information early in the prompt, encouraging it to use the new data rather than relying on its internal training. [1][2]",
+        "gold": "Adding relevant retrieved context to the user's input to guide the model's response",
+        "citations": [
+          "wiki_Retrieval-augmented_generation.html#3",
+          "wiki_Retrieval-augmented_generation.html#4"
+        ],
+        "em": 0.0,
+        "f1": 0.2068965517241379,
+        "total_ms": 12184.4,
+        "gen_tokens": 1293,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 4,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1443
+      },
+      {
+        "id": "q20",
+        "answerable": true,
+        "abstained": false,
+        "answer": "Google’s Bard first gave wrong information about the James Webb Space Telescope, which contributed to a $100 billion drop in Google’s stock value. [1]",
+        "gold": "Incorrect information about the James Webb Space Telescope, followed by a $100 billion decline in Google's stock value",
+        "citations": [
+          "wiki_Retrieval-augmented_generation.html#2"
+        ],
+        "em": 0.0,
+        "f1": 0.5945945945945946,
+        "total_ms": 7271.2,
+        "gen_tokens": 1301,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 2,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1521
+      },
+      {
+        "id": "q21",
+        "answerable": true,
+        "abstained": false,
+        "answer": "Vector databases typically implement **approximate nearest neighbor (ANN) algorithms** to find records that are semantically similar to a given input. [1]",
+        "gold": "Approximate nearest neighbor algorithms",
+        "citations": [
+          "wiki_Vector_database.html#3"
+        ],
+        "em": 0.0,
+        "f1": 0.34782608695652173,
+        "total_ms": 1324.1,
+        "gen_tokens": 1270,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 2,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1418
+      },
+      {
+        "id": "q22",
+        "answerable": true,
+        "abstained": false,
+        "answer": "Common techniques for similarity search on high‑dimensional vectors include Hierarchical Navigable Small World (HNSW) graphs, Locality‑Sensitive Hashing (LSH) and sketching, Product Quantization (PQ), and Inverted files. [1][2]",
+        "gold": "HNSW graphs, locality-sensitive hashing, product quantization, inverted files",
+        "citations": [
+          "wiki_Vector_database.html#4",
+          "wiki_Vector_database.html#5"
+        ],
+        "em": 0.0,
+        "f1": 0.411764705882353,
+        "total_ms": 9929.5,
+        "gen_tokens": 1294,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 4,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1478
+      },
+      {
+        "id": "q23",
+        "answerable": true,
+        "abstained": false,
+        "answer": "HNSW‑based implementations have been among the best performers in recent benchmarks. [1]",
+        "gold": "HNSW-based implementations",
+        "citations": [
+          "wiki_Vector_database.html#5"
+        ],
+        "em": 0.0,
+        "f1": 0.16666666666666669,
+        "total_ms": 9215.4,
+        "gen_tokens": 1264,
+        "gen_cost_usd": 0.0,
+        "faithfulness": 1.0,
+        "n_claims": 1,
+        "relevance": 1.0,
+        "relevance_raw": 5,
+        "parse": "direct",
+        "judge_cost_usd": 0.0,
+        "judge_tokens": 1386
+      },
+      {
+        "id": "q24",
+        "answerable": false,
+        "abstained": true,
+        "answer": "I could not find this in the indexed documents.",
+        "gold": "",
+        "citations": [],
+        "em": null,
+        "f1": null,
+        "total_ms": 57.0,
+        "gen_tokens": 0,
+        "gen_cost_usd": 0.0
+      },
+      {
+        "id": "q25",
+        "answerable": false,
+        "abstained": true,
+        "answer": "I could not find this in the indexed documents.",
+        "gold": "",
+        "citations": [],
+        "em": null,
+        "f1": null,
+        "total_ms": 9259.9,
+        "gen_tokens": 1206,
+        "gen_cost_usd": 0.0
+      },
+      {
+        "id": "q26",
+        "answerable": false,
+        "abstained": true,
+        "answer": "I could not find this in the indexed documents.",
+        "gold": "",
+        "citations": [],
+        "em": null,
+        "f1": null,
+        "total_ms": 77.4,
+        "gen_tokens": 0,
+        "gen_cost_usd": 0.0
+      },
+      {
+        "id": "q27",
+        "answerable": false,
+        "abstained": true,
+        "answer": "I could not find this in the indexed documents.",
+        "gold": "",
+        "citations": [],
+        "em": null,
+        "f1": null,
+        "total_ms": 9133.5,
+        "gen_tokens": 1148,
+        "gen_cost_usd": 0.0
+      },
+      {
+        "id": "q28",
+        "answerable": false,
+        "abstained": true,
+        "answer": "I could not find this in the indexed documents.",
+        "gold": "",
+        "citations": [],
+        "em": null,
+        "f1": null,
+        "total_ms": 7877.1,
+        "gen_tokens": 1186,
+        "gen_cost_usd": 0.0
+      }
+    ]
+  }
+}

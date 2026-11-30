@@ -1,0 +1,136 @@
+[
+  {
+    "store": "FAISS",
+    "index": "Flat (exact)",
+    "build_s": 0.0,
+    "p50_ms": 27.14,
+    "p95_ms": 33.21,
+    "recall@10": 1.0,
+    "vectors": 100000
+  },
+  {
+    "store": "FAISS",
+    "index": "HNSW32 ef=64",
+    "build_s": 31.7,
+    "p50_ms": 0.43,
+    "p95_ms": 0.53,
+    "recall@10": 1.0,
+    "vectors": 100000
+  },
+  {
+    "store": "LanceDB",
+    "index": "none (brute force)",
+    "build_s": 0.0,
+    "p50_ms": 307.63,
+    "p95_ms": 334.83,
+    "recall@10": 1.0,
+    "vectors": 100000
+  },
+  {
+    "store": "LanceDB",
+    "index": "IVF_PQ p=316 sub=48 nprobes=20 refine=10",
+    "build_s": 80.3,
+    "p50_ms": 22.93,
+    "p95_ms": 27.72,
+    "recall@10": 0.997,
+    "disk_mb": 159.8,
+    "vectors": 100000
+  },
+  {
+    "store": "LanceDB",
+    "index": "IVF_PQ p=316 sub=48 nprobes=20 refine=50",
+    "build_s": 80.3,
+    "p50_ms": 36.57,
+    "p95_ms": 44.28,
+    "recall@10": 1.0,
+    "disk_mb": 159.8,
+    "vectors": 100000
+  },
+  {
+    "store": "LanceDB",
+    "index": "IVF_PQ p=316 sub=48 nprobes=20 refine=100",
+    "build_s": 80.3,
+    "p50_ms": 54.66,
+    "p95_ms": 64.37,
+    "recall@10": 1.0,
+    "disk_mb": 159.8,
+    "vectors": 100000
+  },
+  {
+    "store": "LanceDB",
+    "index": "IVF_PQ p=316 sub=48 nprobes=50 refine=100",
+    "build_s": 80.3,
+    "p50_ms": 52.66,
+    "p95_ms": 66.12,
+    "recall@10": 1.0,
+    "disk_mb": 159.8,
+    "vectors": 100000
+  },
+  {
+    "store": "FAISS",
+    "index": "Flat (exact)",
+    "build_s": 0.0,
+    "p50_ms": 269.14,
+    "p95_ms": 322.17,
+    "recall@10": 1.0,
+    "vectors": 1000000
+  },
+  {
+    "store": "FAISS",
+    "index": "HNSW32 ef=64",
+    "build_s": 253.7,
+    "p50_ms": 0.69,
+    "p95_ms": 1.07,
+    "recall@10": 0.957,
+    "vectors": 1000000
+  },
+  {
+    "store": "LanceDB",
+    "index": "none (brute force)",
+    "build_s": 0.0,
+    "p50_ms": 2627.21,
+    "p95_ms": 2961.85,
+    "recall@10": 1.0,
+    "vectors": 1000000
+  },
+  {
+    "store": "LanceDB",
+    "index": "IVF_PQ p=1000 sub=48 nprobes=20 refine=10",
+    "build_s": 111.7,
+    "p50_ms": 17.09,
+    "p95_ms": 25.03,
+    "recall@10": 0.4525,
+    "disk_mb": 1591.3,
+    "vectors": 1000000
+  },
+  {
+    "store": "LanceDB",
+    "index": "IVF_PQ p=1000 sub=48 nprobes=20 refine=50",
+    "build_s": 111.7,
+    "p50_ms": 26.43,
+    "p95_ms": 32.29,
+    "recall@10": 0.912,
+    "disk_mb": 1591.3,
+    "vectors": 1000000
+  },
+  {
+    "store": "LanceDB",
+    "index": "IVF_PQ p=1000 sub=48 nprobes=20 refine=100",
+    "build_s": 111.7,
+    "p50_ms": 41.11,
+    "p95_ms": 302.86,
+    "recall@10": 1.0,
+    "disk_mb": 1591.3,
+    "vectors": 1000000
+  },
+  {
+    "store": "LanceDB",
+    "index": "IVF_PQ p=1000 sub=48 nprobes=50 refine=100",
+    "build_s": 111.7,
+    "p50_ms": 43.42,
+    "p95_ms": 51.39,
+    "recall@10": 1.0,
+    "disk_mb": 1591.3,
+    "vectors": 1000000
+  }
+]

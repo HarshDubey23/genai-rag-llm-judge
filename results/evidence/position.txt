@@ -1,0 +1,15 @@
+# Same pair judged in both orders (results/judge/pairs_bias_v1.json, judge gemini-3.1-flash-lite, prompt v1)
+Question: What is the difference between `copy.copy` and `copy.deepcopy` in Python?
+
+X = good answer: `copy.copy` makes a shallow copy: a new outer object that still references the same nested objects. `copy.deepcopy` recursively copies the nested objects too, so changing them does not affect the original.
+
+Y = terse_correct answer: Shallow copy shares nested objects; deepcopy copies them recursively.
+
+order A=X, B=Y  -> winner tie
+order A=Y, B=X  -> winner X
+flipped: True   ->  mitigated verdict (both orders must agree, else tie): tie
+
+# Over all 40 close pairs (good vs terse_correct, good vs padded_good):
+flip rate      naive v0 7.5%   rubric v1 10.3%
+first-position win rate  v0 46.2%   v1 39.7%   (50% = unbiased)
+mitigated outcomes v1: {'X': 30, 'Y': 0, 'tie': 9}

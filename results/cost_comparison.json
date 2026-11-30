@@ -1,0 +1,133 @@
+{
+  "assumptions": {
+    "dim": 384,
+    "queries_per_month": 100000,
+    "monthly_churn": 0.1,
+    "pc_storage_per_gb": 0.33,
+    "pc_read_per_m_ru": 16.0,
+    "pc_write_per_m_wu": 4.0,
+    "pc_min_monthly": 50.0,
+    "pc_ru_per_query_per_gb": 1.0,
+    "pc_ru_min": 0.25,
+    "pc_wu_per_kb": 1.0,
+    "pod_hourly": 0.096,
+    "pod_capacity_768d": 1000000,
+    "replicas": 1,
+    "ebs_gp3_per_gb": 0.08,
+    "s3_per_gb": 0.023,
+    "pq_bytes_per_vector": 48,
+    "ram_overhead_gb": 1.0,
+    "ec2_menu": [
+      [
+        "t4g.small",
+        12.264,
+        2
+      ],
+      [
+        "t4g.medium",
+        24.528,
+        4
+      ],
+      [
+        "t4g.large",
+        49.056,
+        8
+      ],
+      [
+        "r7g.large",
+        78.183,
+        16
+      ]
+    ],
+    "bytes_per_vector_measured": 2330
+  },
+  "rows": [
+    {
+      "vectors": 100000,
+      "self_hosted": {
+        "instance": "t4g.small",
+        "ram_needed_gb": 1.2,
+        "data_gb": 0.23,
+        "compute": 12.26,
+        "storage": 0.64,
+        "total": 12.9
+      },
+      "pinecone_serverless": {
+        "gb": 0.23,
+        "read_units": 25000,
+        "usage": 0.57,
+        "total": 50.0
+      },
+      "pinecone_pods": {
+        "pods": 1,
+        "total": 70.08
+      },
+      "pinecone_serverless_at_1M_queries": {
+        "gb": 0.23,
+        "read_units": 250000,
+        "usage": 4.17,
+        "total": 50.0
+      },
+      "savings_vs_serverless": 0.742,
+      "savings_vs_pods": 0.816
+    },
+    {
+      "vectors": 1000000,
+      "self_hosted": {
+        "instance": "t4g.medium",
+        "ram_needed_gb": 3.0,
+        "data_gb": 2.33,
+        "compute": 24.53,
+        "storage": 0.64,
+        "total": 25.17
+      },
+      "pinecone_serverless": {
+        "gb": 2.33,
+        "read_units": 233000,
+        "usage": 5.43,
+        "total": 50.0
+      },
+      "pinecone_pods": {
+        "pods": 1,
+        "total": 70.08
+      },
+      "pinecone_serverless_at_1M_queries": {
+        "gb": 2.33,
+        "read_units": 2330000,
+        "usage": 38.98,
+        "total": 50.0
+      },
+      "savings_vs_serverless": 0.497,
+      "savings_vs_pods": 0.641
+    },
+    {
+      "vectors": 10000000,
+      "self_hosted": {
+        "instance": "t4g.large",
+        "ram_needed_gb": 7.68,
+        "data_gb": 23.3,
+        "compute": 49.06,
+        "storage": 2.8,
+        "total": 51.86
+      },
+      "pinecone_serverless": {
+        "gb": 23.3,
+        "read_units": 2330000,
+        "usage": 54.29,
+        "total": 54.29
+      },
+      "pinecone_pods": {
+        "pods": 5,
+        "total": 350.4
+      },
+      "pinecone_serverless_at_1M_queries": {
+        "gb": 23.3,
+        "read_units": 23300000,
+        "usage": 389.81,
+        "total": 389.81
+      },
+      "savings_vs_serverless": 0.045,
+      "savings_vs_pods": 0.852
+    }
+  ]
+}

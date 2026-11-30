@@ -1,0 +1,17 @@
+$ RAG_DB_PATH=/tmp/fresh python -m rag.cli ingest corpus     # run 1: empty store
+{
+  "files": 6,
+  "skipped": 0,
+  "ingested": 6,
+  "chunks_added": 280,
+  "total_vectors": 280
+}
+
+$ RAG_DB_PATH=/tmp/fresh python -m rag.cli ingest corpus     # run 2: same corpus again
+{
+  "files": 6,
+  "skipped": 6,
+  "ingested": 0,
+  "chunks_added": 0,
+  "total_vectors": 280
+}

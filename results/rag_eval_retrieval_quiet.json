@@ -1,0 +1,509 @@
+{
+  "config": {
+    "k": 5,
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "dim": 384,
+    "chunk_tokens": 200,
+    "chunk_overlap": 40,
+    "min_score": 0.3,
+    "gen_model": "openai/gpt-4o-mini",
+    "judge_model": "meta-llama/llama-3.3-70b-instruct",
+    "store": "LanceDB (embedded, local disk)"
+  },
+  "corpus": {
+    "files": 6,
+    "vectors": 280
+  },
+  "questions": {
+    "total": 28,
+    "answerable": 23
+  },
+  "storage": {
+    "bytes_per_vector": 2330,
+    "vector_bytes": 1536,
+    "mean_text_and_metadata_bytes": 794,
+    "lancedb_dir_bytes": 738824,
+    "note": "dir size includes version manifests of a tiny table"
+  },
+  "retrieval": {
+    "hybrid": {
+      "hit": 0.7826,
+      "recall": 0.6312,
+      "rr": 0.6493,
+      "ndcg": 0.5983,
+      "precision": 0.2,
+      "ctx_precision": 0.6435
+    },
+    "dense_only": {
+      "hit": 0.6522,
+      "recall": 0.4993,
+      "rr": 0.4674,
+      "ndcg": 0.4252,
+      "precision": 0.1565,
+      "ctx_precision": 0.4638
+    },
+    "hybrid_with_doc_type_filter": {
+      "hit": 0.8261,
+      "recall": 0.7181,
+      "rr": 0.7391,
+      "ndcg": 0.6989,
+      "precision": 0.2174,
+      "ctx_precision": 0.7355
+    },
+    "hit_at": {
+      "hybrid": {
+        "1": 0.6087,
+        "3": 0.6522,
+        "5": 0.7826,
+        "10": 0.913
+      },
+      "dense": {
+        "1": 0.3478,
+        "3": 0.5217,
+        "5": 0.6522,
+        "10": 0.7826
+      }
+    },
+    "per_question": [
+      {
+        "id": "q01",
+        "n_relevant": 2,
+        "ranked": [
+          "chokepoints_paper.pdf#6",
+          "chokepoints_paper.pdf#134",
+          "chokepoints_README.md#24",
+          "chokepoints_paper.pdf#140",
+          "chokepoints_paper.pdf#63"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q02",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#6",
+          "wiki_Retrieval-augmented_generation.html#4",
+          "wiki_Retrieval-augmented_generation.html#5",
+          "chokepoints_README.md#50",
+          "chokepoints_README.md#51"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q03",
+        "n_relevant": 2,
+        "ranked": [
+          "chokepoints_paper.pdf#3",
+          "chokepoints_README.md#11",
+          "chokepoints_README.md#5",
+          "chokepoints_README.md#6",
+          "chokepoints_paper.pdf#70"
+        ],
+        "hit": 1.0,
+        "recall": 0.5,
+        "rr": 1.0,
+        "ndcg": 0.6131471927654584,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q04",
+        "n_relevant": 3,
+        "ranked": [
+          "chokepoints_README.md#0",
+          "chokepoints_README.md#14",
+          "chokepoints_paper.pdf#13",
+          "chokepoints_paper.pdf#79",
+          "chokepoints_paper.pdf#80"
+        ],
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "rr": 1.0,
+        "ndcg": 0.46927872602275644,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q05",
+        "n_relevant": 5,
+        "ranked": [
+          "chokepoints_paper.pdf#1",
+          "chokepoints_README.md#3",
+          "chokepoints_README.md#4",
+          "chokepoints_README.md#5",
+          "chokepoints_paper.pdf#0"
+        ],
+        "hit": 1.0,
+        "recall": 0.6,
+        "rr": 1.0,
+        "ndcg": 0.7227265726449519,
+        "precision": 0.6,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q06",
+        "n_relevant": 4,
+        "ranked": [
+          "chokepoints_paper.pdf#7",
+          "chokepoints_paper.pdf#6",
+          "chokepoints_paper.pdf#99",
+          "chokepoints_paper.pdf#108",
+          "chokepoints_paper.pdf#118"
+        ],
+        "hit": 1.0,
+        "recall": 0.25,
+        "rr": 0.2,
+        "ndcg": 0.15101961822780524,
+        "precision": 0.2,
+        "ctx_precision": 0.2
+      },
+      {
+        "id": "q07",
+        "n_relevant": 3,
+        "ranked": [
+          "chokepoints_paper.pdf#107",
+          "chokepoints_paper.pdf#30",
+          "chokepoints_README.md#4",
+          "chokepoints_paper.pdf#8",
+          "chokepoints_paper.pdf#31"
+        ],
+        "hit": 1.0,
+        "recall": 0.3333333333333333,
+        "rr": 0.3333333333333333,
+        "ndcg": 0.23463936301137822,
+        "precision": 0.2,
+        "ctx_precision": 0.3333333333333333
+      },
+      {
+        "id": "q08",
+        "n_relevant": 2,
+        "ranked": [
+          "chokepoints_README.md#37",
+          "chokepoints_paper.pdf#15",
+          "chokepoints_paper.pdf#109",
+          "chokepoints_README.md#38",
+          "chokepoints_paper.pdf#3"
+        ],
+        "hit": 1.0,
+        "recall": 0.5,
+        "rr": 0.2,
+        "ndcg": 0.23719771276929622,
+        "precision": 0.2,
+        "ctx_precision": 0.2
+      },
+      {
+        "id": "q09",
+        "n_relevant": 1,
+        "ranked": [
+          "chokepoints_paper.pdf#62",
+          "chokepoints_paper.pdf#4",
+          "chokepoints_README.md#5",
+          "chokepoints_README.md#3",
+          "chokepoints_README.md#21"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 0.2,
+        "ndcg": 0.38685280723454163,
+        "precision": 0.2,
+        "ctx_precision": 0.2
+      },
+      {
+        "id": "q10",
+        "n_relevant": 1,
+        "ranked": [
+          "chokepoints_README.md#12",
+          "chokepoints_paper.pdf#15",
+          "chokepoints_paper.pdf#104",
+          "chokepoints_paper.pdf#16",
+          "chokepoints_paper.pdf#110"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q11",
+        "n_relevant": 1,
+        "ranked": [
+          "chokepoints_README.md#16",
+          "chokepoints_README.md#37",
+          "chokepoints_paper.pdf#17",
+          "chokepoints_paper.pdf#11",
+          "chokepoints_README.md#6"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q12",
+        "n_relevant": 1,
+        "ranked": [
+          "METHODOLOGY.md#3",
+          "chokepoints_paper.pdf#24",
+          "chokepoints_README.md#3",
+          "chokepoints_paper.pdf#18",
+          "chokepoints_paper.pdf#75"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q13",
+        "n_relevant": 1,
+        "ranked": [
+          "METHODOLOGY.md#8",
+          "METHODOLOGY.md#6",
+          "METHODOLOGY.md#9",
+          "BENCHMARKS.md#6",
+          "chokepoints_paper.pdf#31"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q14",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#10",
+          "wiki_Retrieval-augmented_generation.html#4",
+          "chokepoints_paper.pdf#30",
+          "wiki_Retrieval-augmented_generation.html#7",
+          "wiki_Retrieval-augmented_generation.html#12"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q15",
+        "n_relevant": 2,
+        "ranked": [
+          "BENCHMARKS.md#7",
+          "BENCHMARKS.md#6",
+          "chokepoints_README.md#55",
+          "chokepoints_README.md#56",
+          "BENCHMARKS.md#0"
+        ],
+        "hit": 0.0,
+        "recall": 0.0,
+        "rr": 0.0,
+        "ndcg": 0.0,
+        "precision": 0.0,
+        "ctx_precision": 0.0
+      },
+      {
+        "id": "q16",
+        "n_relevant": 3,
+        "ranked": [
+          "METHODOLOGY.md#3",
+          "BENCHMARKS.md#4",
+          "chokepoints_paper.pdf#24",
+          "BENCHMARKS.md#3",
+          "METHODOLOGY.md#2"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 0.9469024295259745,
+        "precision": 0.6,
+        "ctx_precision": 0.8666666666666667
+      },
+      {
+        "id": "q17",
+        "n_relevant": 2,
+        "ranked": [
+          "BENCHMARKS.md#5",
+          "METHODOLOGY.md#3",
+          "BENCHMARKS.md#4",
+          "chokepoints_paper.pdf#43",
+          "chokepoints_README.md#55"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.4,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q18",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#0",
+          "wiki_Retrieval-augmented_generation.html#23",
+          "wiki_Retrieval-augmented_generation.html#4",
+          "wiki_Retrieval-augmented_generation.html#24",
+          "wiki_Retrieval-augmented_generation.html#2"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q19",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#3",
+          "wiki_Retrieval-augmented_generation.html#4",
+          "wiki_Retrieval-augmented_generation.html#1",
+          "wiki_Retrieval-augmented_generation.html#13",
+          "chokepoints_README.md#57"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q20",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Retrieval-augmented_generation.html#2",
+          "wiki_Retrieval-augmented_generation.html#15",
+          "BENCHMARKS.md#5",
+          "wiki_Retrieval-augmented_generation.html#21",
+          "wiki_Vector_database.html#12"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q21",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Vector_database.html#3",
+          "wiki_Vector_database.html#5",
+          "wiki_Vector_database.html#8",
+          "wiki_Vector_database.html#4",
+          "wiki_Vector_database.html#7"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q22",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Vector_database.html#4",
+          "wiki_Vector_database.html#5",
+          "wiki_Vector_database.html#3",
+          "wiki_Retrieval-augmented_generation.html#7",
+          "wiki_Vector_database.html#8"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      },
+      {
+        "id": "q23",
+        "n_relevant": 1,
+        "ranked": [
+          "wiki_Vector_database.html#5",
+          "wiki_Vector_database.html#8",
+          "wiki_Retrieval-augmented_generation.html#7",
+          "wiki_Vector_database.html#3",
+          "wiki_Vector_database.html#22"
+        ],
+        "hit": 1.0,
+        "recall": 1.0,
+        "rr": 1.0,
+        "ndcg": 1.0,
+        "precision": 0.2,
+        "ctx_precision": 1.0
+      }
+    ]
+  },
+  "top1_dense_score": {
+    "answerable": [
+      0.3547,
+      0.3727,
+      0.4306,
+      0.4555,
+      0.4663,
+      0.5098,
+      0.5152,
+      0.5239,
+      0.527,
+      0.5343,
+      0.5474,
+      0.5701,
+      0.5791,
+      0.5873,
+      0.6076,
+      0.6318,
+      0.6358,
+      0.6411,
+      0.656,
+      0.6649,
+      0.683,
+      0.6837,
+      0.7061
+    ],
+    "unanswerable": [
+      0.1395,
+      0.2039,
+      0.3138,
+      0.3563,
+      0.3747
+    ]
+  },
+  "latency_retrieval": {
+    "hybrid": {
+      "n": 560,
+      "p50_ms": 40.56,
+      "p95_ms": 49.83,
+      "mean_ms": 41.32
+    },
+    "dense": {
+      "n": 560,
+      "p50_ms": 32.69,
+      "p95_ms": 40.04,
+      "mean_ms": 33.3
+    }
+  }
+}

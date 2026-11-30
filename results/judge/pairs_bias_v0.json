@@ -1,0 +1,802 @@
+[
+  {
+    "id": "async_await::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 454,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "async_await::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 635,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "binary_search::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 376,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "binary_search::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 564,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "db_index::good",
+    "order_xy": "Y",
+    "order_yx": "X",
+    "valid": true,
+    "flip": true,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 470,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "db_index::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 666,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "deepcopy::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 495,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "deepcopy::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 702,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "dict_lookup::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 450,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "dict_lookup::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 618,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "gil::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 591,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "gil::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 774,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "git_stash::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 440,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "git_stash::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 603,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "http_codes::good",
+    "order_xy": "Y",
+    "order_yx": "X",
+    "valid": true,
+    "flip": true,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 456,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "http_codes::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 641,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "https::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 405,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "https::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 594,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "image_container::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 441,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "image_container::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 628,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "left_join::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 422,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "left_join::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 608,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "list_tuple::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 462,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "list_tuple::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 638,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "merge_rebase::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 512,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "merge_rebase::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 704,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "mutable_default::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 494,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "mutable_default::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 712,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "overfitting::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 447,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "overfitting::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 650,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "process_thread::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 447,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "process_thread::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 628,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "put_post::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 416,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "put_post::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 618,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "py_is::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 507,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "py_is::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 724,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "race_condition::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 472,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "race_condition::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 650,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  },
+  {
+    "id": "with_stmt::good",
+    "order_xy": "Y",
+    "order_yx": "X",
+    "valid": true,
+    "flip": true,
+    "first_position_won": [
+      false,
+      false
+    ],
+    "final": "tie",
+    "calls": 2,
+    "tokens": 476,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "terse_correct"
+  },
+  {
+    "id": "with_stmt::good",
+    "order_xy": "X",
+    "order_yx": "X",
+    "valid": true,
+    "flip": false,
+    "first_position_won": [
+      true,
+      false
+    ],
+    "final": "X",
+    "calls": 2,
+    "tokens": 651,
+    "cost_usd": 0.0,
+    "parse": [
+      "direct",
+      "direct"
+    ],
+    "other": "padded_good"
+  }
+]

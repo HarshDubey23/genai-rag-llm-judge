@@ -1,0 +1,40 @@
+$ curl -s localhost:8000/health
+{"status": "ok", "vectors": 280}
+
+$ curl -s -X POST localhost:8000/query -H 'Content-Type: application/json' \
+    -d '{"question": "How often does a process reward model find the decisive error compared with the first human-labelled error on ChokeBench?", "k": 5}'
+{
+  "answer": "A process reward model (PRM) identifies the first human‑labelled error in 73 % of ChokeBench traces, but it finds the truly decisive error only 45 % of the time. [2] [3]",
+  "citations": [
+    {
+      "n": 2,
+      "id": "chokepoints_README.md#3",
+      "source": "chokepoints_README.md",
+      "page": null
+    },
+    {
+      "n": 3,
+      "id": "chokepoints_paper.pdf#13",
+      "source": "chokepoints_paper.pdf",
+      "page": 2
+    }
+  ],
+  "chunks_used": 2,
+  "retrieval_ms": 79.7,
+  "generation_ms": 1356.7,
+  "total_ms": 1436.6,
+  "prompt_tokens": 1215,
+  "completion_tokens": 95,
+  "best_dense_score": 0.6797,
+  "abstained": false,
+  "retrieved": [
+    "chokepoints_paper.pdf#1  score=0.6797",
+    "chokepoints_README.md#3  score=0.6422",
+    "chokepoints_paper.pdf#13  score=0.5891",
+    "chokepoints_paper.pdf#0  score=0.6305",
+    "chokepoints_README.md#5  score=0.5791"
+  ]
+}
+
+$ tail -n 1 results/rag_queries.jsonl   # per-query log line written by the service
+{"question": "How often does a process reward model find the decisive error compared with the first human-labelled error on ChokeBench?", "chunks_used": 2, "retrieval_ms": 79.7, "generation_ms": 1356.7, "total_ms": 1436.6, "prompt_tokens": 1215, "completion_tokens": 95, "abstained": false}
