@@ -1,0 +1,10 @@
+.env
+.venv/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+results/_stale/
+results/_*.log
+submission/
+internship_replies.md
