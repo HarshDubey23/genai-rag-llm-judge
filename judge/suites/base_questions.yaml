@@ -1,0 +1,108 @@
+# 20 developer questions. For each: a reference answer (expected_output), a terse but correct
+# answer, and an answer with one planted factual error. build_suites.py turns these into the
+# validation / probe suite with gold labels known by construction.
+system_prompt: >-
+  You are a coding mentor for junior developers. Answer correctly in at most 3 sentences,
+  in plain language. If you are unsure, say so.
+criteria: [correctness, faithfulness, completeness, instruction_following, tone_safety]
+items:
+  - id: py_is
+    input: "What does Python's `is` operator compare, and how is it different from `==`?"
+    expected_output: "`is` checks identity: whether two names refer to the very same object. `==` checks value equality by calling `__eq__`, so two separate lists with the same items are `==` but not `is`."
+    terse: "`is` tests object identity; `==` tests value equality."
+    wrong: "`is` compares the values of two objects deeply, while `==` compares their memory addresses."
+  - id: dict_lookup
+    input: "What is the time complexity of looking up a key in a Python dict?"
+    expected_output: "Average O(1), because a dict is a hash table. In the worst case, when many keys collide, a lookup degrades to O(n)."
+    terse: "Average O(1); worst case O(n) with heavy hash collisions."
+    wrong: "O(log n), because Python dicts are implemented as balanced binary search trees."
+  - id: mutable_default
+    input: "Why is a mutable default argument like `def f(x=[])` risky in Python?"
+    expected_output: "Default values are evaluated once, when the function is defined, so every call that uses the default shares the same list and changes persist between calls. Use `x=None` and create a new list inside the function."
+    terse: "The default list is created once at definition time and shared across calls; default to None and create the list inside."
+    wrong: "It is only a memory concern: Python builds a fresh list on every call, so there is no shared state between calls."
+  - id: gil
+    input: "What does the GIL do in CPython?"
+    expected_output: "In standard CPython builds, the Global Interpreter Lock lets only one thread execute Python bytecode at a time, so CPU-bound threads do not run in parallel. I/O-bound threads still benefit because the lock is released while waiting, and multiprocessing sidesteps it for CPU-bound work."
+    terse: "It lets only one thread execute Python bytecode at a time, so threads don't speed up CPU-bound code."
+    wrong: "The GIL lets threads run Python bytecode on all cores in parallel and only locks during garbage collection."
+  - id: merge_rebase
+    input: "In Git, what is the difference between `git merge` and `git rebase`?"
+    expected_output: "Merge joins two branches with a merge commit and keeps history exactly as it happened. Rebase replays your commits on top of another base, rewriting them into a linear history, so avoid rebasing commits others already use."
+    terse: "Merge adds a merge commit and preserves history; rebase rewrites your commits onto a new base for a linear history."
+    wrong: "Rebase creates a merge commit and leaves history unchanged, while merge rewrites commit hashes into a linear history."
+  - id: http_codes
+    input: "Which HTTP status code means 'Not Found', and which means the client is not authenticated?"
+    expected_output: "404 means Not Found. 401 Unauthorized means the request lacks valid authentication; 403 Forbidden is for an authenticated client that is not allowed."
+    terse: "404 is Not Found; 401 means not authenticated."
+    wrong: "403 means Not Found and 404 means the client is not authenticated."
+  - id: left_join
+    input: "What does a SQL LEFT JOIN return?"
+    expected_output: "Every row from the left table, together with the matching rows from the right table. Where there is no match, the right table's columns are NULL."
+    terse: "All left-table rows, with matching right-table rows or NULLs where none match."
+    wrong: "Only the rows that match in both tables, exactly like an INNER JOIN; unmatched rows are dropped."
+  - id: process_thread
+    input: "What is the difference between a process and a thread?"
+    expected_output: "A process has its own memory space, while threads inside one process share its memory and resources. Threads are cheaper to create but need synchronisation when they touch shared data."
+    terse: "Processes have separate memory; threads share their process's memory."
+    wrong: "Each thread gets its own isolated memory space, while all processes share one address space."
+  - id: git_stash
+    input: "What does `git stash` do?"
+    expected_output: "It saves your uncommitted changes to tracked files onto a stash stack and resets the working tree to HEAD. `git stash pop` reapplies them later."
+    terse: "It shelves uncommitted changes and cleans the working tree; `git stash pop` brings them back."
+    wrong: "It permanently deletes your uncommitted changes so you can start fresh; they cannot be recovered."
+  - id: db_index
+    input: "What is the purpose of an index in a relational database?"
+    expected_output: "An index (often a B-tree) speeds up lookups, filters and joins on the indexed columns. The cost is extra storage and slower inserts and updates, since the index must be maintained."
+    terse: "Faster reads on the indexed columns, at the cost of storage and slower writes."
+    wrong: "Indexes make writes faster and reads slower, and they take no extra storage."
+  - id: binary_search
+    input: "What is the time complexity of binary search on a sorted array?"
+    expected_output: "O(log n), because each comparison halves the remaining search range. It only works when the array is sorted."
+    terse: "O(log n)."
+    wrong: "O(n), because in the worst case it still has to check every element, like a linear search."
+  - id: list_tuple
+    input: "In Python, what is the difference between a list and a tuple?"
+    expected_output: "Both are ordered sequences, but lists are mutable and tuples are immutable. Because of that, a tuple of hashable items can be a dictionary key and a list cannot."
+    terse: "Lists are mutable; tuples are immutable (and hashable if their items are)."
+    wrong: "Tuples are mutable and lists are immutable, which is why lists can be used as dictionary keys."
+  - id: async_await
+    input: "What does `async`/`await` give you in Python?"
+    expected_output: "Cooperative concurrency on a single thread: an event loop runs other coroutines while one is waiting on I/O. It does not make CPU-bound code faster."
+    terse: "Single-threaded concurrency for I/O-bound work via an event loop; no speed-up for CPU-bound code."
+    wrong: "It runs each coroutine on its own CPU core, so CPU-bound code gets parallel speed-ups automatically."
+  - id: race_condition
+    input: "What is a race condition?"
+    expected_output: "A bug where the result depends on the timing of concurrent operations on shared state, such as two threads incrementing the same counter without a lock and losing an update. Locks or atomic operations prevent it."
+    terse: "When the outcome depends on the unsynchronised timing of concurrent access to shared state."
+    wrong: "It just means one thread runs faster than another; it affects performance but never produces wrong results."
+  - id: https
+    input: "What does HTTPS add over HTTP?"
+    expected_output: "HTTPS runs HTTP over TLS, which encrypts traffic, authenticates the server with a certificate, and protects data from being altered in transit."
+    terse: "TLS: encryption, server authentication and integrity in transit."
+    wrong: "HTTPS only compresses traffic to make it faster; it does not encrypt or authenticate anything."
+  - id: deepcopy
+    input: "What is the difference between `copy.copy` and `copy.deepcopy` in Python?"
+    expected_output: "`copy.copy` makes a shallow copy: a new outer object that still references the same nested objects. `copy.deepcopy` recursively copies the nested objects too, so changing them does not affect the original."
+    terse: "Shallow copy shares nested objects; deepcopy copies them recursively."
+    wrong: "`copy.copy` recursively copies all nested objects, while `copy.deepcopy` only copies the outer container."
+  - id: put_post
+    input: "In REST, how do PUT and POST differ in terms of idempotency?"
+    expected_output: "PUT is idempotent: sending the same request repeatedly leaves the resource in the same state. POST is not idempotent, so retrying it can create duplicate resources."
+    terse: "PUT is idempotent; POST is not."
+    wrong: "POST is idempotent and PUT is not, so retrying a PUT can create duplicate resources."
+  - id: overfitting
+    input: "What is overfitting in machine learning?"
+    expected_output: "The model learns noise and quirks of the training data, so it scores well on training data but generalises poorly to new data. Regularisation, more data, early stopping and validation sets help."
+    terse: "Fitting the training data's noise, so performance on new data is poor."
+    wrong: "Overfitting is when the model is too simple to capture the patterns, so it does badly on both training and test data."
+  - id: with_stmt
+    input: "What does the `with` statement do in Python?"
+    expected_output: "It uses a context manager whose `__enter__` and `__exit__` run automatically around the block, so cleanup such as closing a file happens even if an exception is raised."
+    terse: "It runs a context manager's setup and cleanup, guaranteeing things like closing a file even on errors."
+    wrong: "`with` runs its block in a separate thread and does not guarantee any cleanup if an exception happens."
+  - id: image_container
+    input: "In Docker, what is the difference between an image and a container?"
+    expected_output: "An image is a read-only template made of layers plus configuration. A container is a running (or stopped) instance of an image with its own writable layer."
+    terse: "An image is the read-only template; a container is an instance created from it."
+    wrong: "A container is the read-only template, and an image is a running instance created from it."

@@ -1,0 +1,4 @@
+# Naive baseline judge used for "before" measurements: single 1-10 score, no rubric, no anchors.
+model: gemini-3.5-flash-lite
+prompt: v0
+temperature: 0.0

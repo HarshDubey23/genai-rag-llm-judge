@@ -1,0 +1,4 @@
+# Stage-2 naive baseline (prompt v0) on the stage-2 judge model, for the position/length before-after.
+model: gemini-3.1-flash-lite
+prompt: v0
+temperature: 0.0

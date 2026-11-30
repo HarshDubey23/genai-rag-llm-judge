@@ -1,0 +1,4 @@
+# Judge: Google Gemini family; generators are OpenAI gpt-oss, so the judge never grades its own family in the main runs.
+model: gemini-3.5-flash-lite
+prompt: v1          # rubric + score anchors + per-criterion evidence
+temperature: 0.0

@@ -1,0 +1,4 @@
+# Stage-2 judge (same prompt v1, second Gemini model): used after stage 1 hit the free 500 requests/day cap.
+model: gemini-3.1-flash-lite
+prompt: v1          # rubric + score anchors + per-criterion evidence
+temperature: 0.0

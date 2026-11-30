@@ -1,0 +1,4 @@
+name: A_prompt_v1
+model: openai/gpt-oss-20b
+temperature: 0.0
+system_prompt: "Answer the user's question."

@@ -1,0 +1,4 @@
+# Same-family judge, used ONLY to measure self-enhancement bias.
+model: openai/gpt-oss-120b
+prompt: v1
+temperature: 0.0
