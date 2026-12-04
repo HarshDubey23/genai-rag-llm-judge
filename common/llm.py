@@ -17,7 +17,7 @@ _lock = threading.Lock()
 GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
 
 
-def _route(model: str) -> tuple[str, str]:
+def _route(model: str) -> tuple[str, str | None]:
     """(base_url, key). gemini-*/gemma-* go to Google's OpenAI-compatible endpoint; everything else to LLM_BASE_URL
     (Groq or OpenRouter), so a judge and a generator can live on different providers."""
     if model.startswith(("gemini", "gemma")):
@@ -25,8 +25,6 @@ def _route(model: str) -> tuple[str, str]:
     else:
         base = os.getenv("LLM_BASE_URL", "https://openrouter.ai/api/v1").rstrip("/")
         key = os.getenv("LLM_API_KEY") or os.getenv("OPENROUTER_API_KEY")
-    if not key:
-        raise RuntimeError(f"No API key for {model}: set GEMINI_API_KEY or LLM_API_KEY in the environment or .env")
     return base, key
 
 
@@ -36,7 +34,7 @@ _cache: dict = {}
 def _replay(log_path, tag: str, body: dict):
     """LLM_REPLAY=1: reuse the logged response of an identical (tag, request) so a crashed experiment resumes without
     re-running finished calls. Tags differ between repeated runs (e.g. retest r0 / r1), so those are never merged."""
-    if not (log_path and os.getenv("LLM_REPLAY") == "1" and Path(log_path).exists()):
+    if not (log_path and os.getenv("LLM_REPLAY") in ("1", "only") and Path(log_path).exists()):
         return None
     with _lock:
         if str(log_path) not in _cache:
@@ -94,7 +92,14 @@ def chat(model: str, messages: list[dict], temperature: float = 0.0, max_tokens:
         body["reasoning_effort"] = "low"  # measured: ~25% fewer tokens per verdict, same JSON
     hit = _replay(log_path, tag, body)
     t0 = time.perf_counter()
-    raw = hit["raw_response"] if hit else _post(base, key, body)
+    if hit is not None:
+        raw = hit["raw_response"]
+    else:
+        if os.getenv("LLM_REPLAY") == "only":
+            raise RuntimeError(f"No recorded response for {model} (tag {tag!r}, log {log_path}).")
+        if not key:
+            raise RuntimeError(f"No API key for {model}: set GEMINI_API_KEY or LLM_API_KEY in the environment or .env")
+        raw = _post(base, key, body)
     latency_ms = hit["latency_ms"] if hit else (time.perf_counter() - t0) * 1000
     usage = raw.get("usage") or {}
     out = {

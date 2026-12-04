@@ -1,0 +1,2 @@
+# HTML snapshots are input documents for the retrieval benchmark.
+corpus/*.html linguist-vendored
