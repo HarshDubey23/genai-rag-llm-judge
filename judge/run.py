@@ -5,6 +5,7 @@
 """
 import argparse
 import json
+import os
 import statistics as st
 from dataclasses import replace
 from pathlib import Path
@@ -197,7 +198,8 @@ def main():
     a.add_argument("--gen-b", required=True)
     a.add_argument("--judge", default="judge/configs/judge_v1.yaml")
     a.add_argument("--out", default="results/judge/ab_report.json")
-    sub.add_parser("experiments")
+    exp = sub.add_parser("experiments")
+    exp.add_argument("--replay-only", action="store_true", help="Re-score recorded responses without contacting a provider.")
     args = ap.parse_args()
     if args.cmd == "suite":
         cases, ver = run_suite(args.suite, jcfg(args.judge))
@@ -211,6 +213,10 @@ def main():
                           "A": {k: v for k, v in rep["pointwise_A"].items() if k != "verdicts"},
                           "B": {k: v for k, v in rep["pointwise_B"].items() if k != "verdicts"}}, indent=2))
     else:
+        if args.replay_only:
+            os.environ["LLM_REPLAY"] = "only"
+            # The checked-in generator and self-preference logs use the Groq request format.
+            os.environ.setdefault("LLM_BASE_URL", "https://api.groq.com/openai/v1")
         experiments()
 
 

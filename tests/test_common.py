@@ -76,6 +76,25 @@ def test_replay_reuses_logged_call_only_for_same_tag_and_request(tmp_path, monke
     assert len(calls) == 2 and len(log.read_text().splitlines()) == 2
 
 
+def test_replay_only_works_without_keys_and_stops_on_miss(tmp_path, monkeypatch):
+    import json
+    import common.llm as llm
+
+    monkeypatch.setenv("LLM_REPLAY", "only")
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.setattr(llm, "_post", lambda *args: pytest.fail("offline replay made a network request"))
+    messages = [{"role": "user", "content": "question"}]
+    request = {"model": "gemini-test", "messages": messages, "temperature": 0.0, "max_tokens": 700}
+    record = {"tag": "recorded", "request": request, "latency_ms": 12,
+              "raw_response": {"choices": [{"message": {"content": "recorded answer"}}]}}
+    log = tmp_path / "calls.jsonl"
+    log.write_text(json.dumps(record) + "\n", encoding="utf-8")
+    assert llm.chat("gemini-test", messages, log_path=log, tag="recorded")["text"] == "recorded answer"
+    with pytest.raises(RuntimeError, match="No recorded response"):
+        llm.chat("gemini-test", messages, log_path=log, tag="missing")
+    assert len(log.read_text().splitlines()) == 1
+
+
 def test_under_closed_object_is_completed_not_guessed():
     from common.jsonfix import parse_json_object
     obj, how = parse_json_object('{"criteria": {"c": {"winner": "tie"}, "winner": "B", "rationale": "x"}')

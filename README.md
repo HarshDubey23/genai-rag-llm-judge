@@ -1,4 +1,4 @@
-# Gen AI take-home: cost-efficient RAG + LLM-as-judge
+# Hybrid retrieval and LLM-as-judge evaluation
 
 Two problems, one repo. Every number below comes from a file in `results/`, produced by the command next to it.
 What broke along the way and how it was fixed is in [docs/ENGINEERING_LOG.md](docs/ENGINEERING_LOG.md).
@@ -10,7 +10,18 @@ What broke along the way and how it was fixed is in [docs/ENGINEERING_LOG.md](do
 | Answer / extra judge | Qwen3.8-27B (Alibaba) grades faithfulness | gpt-oss-120b, used only for the self-preference control |
 | Total LLM cost | $0 (free tiers) | $0 (991 judge calls, 856K tokens) |
 
-## Setup (about 5 minutes)
+## Reproduce the judge report without an API key
+
+From the repository root in a Python 3.11+ virtual environment, install the judge dependencies and replay the recorded calls. This path runs on CPU and stops if a matching response is missing.
+
+```sh
+python -m pip install httpx python-dotenv PyYAML
+python -m judge.run experiments --replay-only
+```
+
+Compare the resulting [judge report](results/judge/report.json) with the [recorded requests and responses](results/judge/calls.jsonl). The RAG experiment has a separate [retrieval evaluation](results/rag_eval.json).
+
+## Set up the full experiment
 
 ```bash
 python -m venv .venv && .venv\Scripts\activate      # Linux/macOS: source .venv/bin/activate
@@ -94,7 +105,7 @@ FAISS HNSW reached 0.957 at 0.7 ms, but holds every vector in RAM and took 254 s
 python -m judge.run suite --suite judge/suites/validation.yaml --judge judge/configs/judge_v1.yaml
 python -m judge.run ab --gen-a judge/configs/gen_a_prompt_v1.yaml --gen-b judge/configs/gen_b_prompt_v2.yaml
 python -m judge.run experiments            # every number below -> results/judge/report.json
-LLM_REPLAY=1 python -m judge.run experiments   # re-score from the logged responses, no API calls
+python -m judge.run experiments --replay-only  # re-score the recorded experiment offline
 ```
 
 ![Judge pipeline](docs/judge_pipeline.png)
