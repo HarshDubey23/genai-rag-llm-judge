@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      # The tests never load the embedding model, so skip the packages only it and the plots need.
+      - run: grep -vE '^(torch|transformers|sentence-transformers|faiss-cpu|python-docx|matplotlib)==' requirements.txt > ci-requirements.txt
+      - run: pip install -r ci-requirements.txt
+      - run: python -m pytest -q
+
+  judge-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install httpx python-dotenv PyYAML
+      - run: cp results/judge/report.json committed.json
+      - run: python -m judge.run experiments --replay-only
+      - name: Recomputed report equals the committed one
+        run: python -c "import json; a, b = (json.load(open(p, encoding='utf-8')) for p in ('committed.json', 'results/judge/report.json')); assert a == b, 'results/judge/report.json differs from the replay'"

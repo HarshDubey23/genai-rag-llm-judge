@@ -1,5 +1,7 @@
 # Hybrid retrieval and LLM-as-judge evaluation
 
+[![CI](https://github.com/HarshDubey23/genai-rag-llm-judge/actions/workflows/ci.yml/badge.svg)](https://github.com/HarshDubey23/genai-rag-llm-judge/actions/workflows/ci.yml)
+
 Two problems, one repo. Every number below comes from a file in `results/`, produced by the command next to it.
 What broke along the way and how it was fixed is in [docs/ENGINEERING_LOG.md](docs/ENGINEERING_LOG.md).
 
@@ -12,7 +14,7 @@ What broke along the way and how it was fixed is in [docs/ENGINEERING_LOG.md](do
 
 ## Reproduce the judge report without an API key
 
-From the repository root in a Python 3.11+ virtual environment, install the judge dependencies and replay the recorded calls. This path runs on CPU and stops if a matching response is missing.
+From the repository root in a Python 3.11+ virtual environment, install the judge dependencies and replay the recorded calls. This path runs on CPU and stops if a matching response is missing. CI runs it on every change and fails if any number in the report differs.
 
 ```sh
 python -m pip install httpx python-dotenv PyYAML
@@ -27,7 +29,7 @@ Compare the resulting [judge report](results/judge/report.json) with the [record
 python -m venv .venv && .venv\Scripts\activate      # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 copy .env.example .env                               # set LLM_API_KEY (Groq) and GEMINI_API_KEY
-python -m pytest -q                                  # 22 offline tests
+python -m pytest -q                                  # 23 offline tests
 ```
 
 Python 3.11+, CPU only. The embedding model (all-MiniLM-L6-v2, 90 MB) runs locally. Models named `gemini-*` go to
@@ -173,3 +175,7 @@ results/  every metric file the README and the submission quote
 docs/     diagrams, evidence screenshots, ENGINEERING_LOG.md
 scripts/  diagrams, screenshot rendering, template filling
 ```
+
+## License
+
+The code is [MIT](LICENSE). The two Wikipedia pages in `corpus/` are CC BY-SA 4.0.
